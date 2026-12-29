@@ -2,22 +2,25 @@
 # -*- coding: utf-8 -*-
 """
 Konja Power — 一键批量配置 Open Graph (OG) 标签与 Schema.org (Organization + sameAs) 结构化数据脚本
-（v5：仅预置 european-bess.github.io 与 125Kw-261kWh-cabinet 两个仓库/单页配置，支持：
-  1. 按仓库名/站点目录自动匹配专属 og:image（根目录 + 所有多语言子目录统一生效）
-  2. 命令行 --repo / --image / --site-url 一键覆盖
-  3. 保留「精确文件 > 目录前缀 > 仓库默认图 > 自动抓图 > LOGO_URL 兜底」完整优先级
+（v7 修复版：
+  1. 自动清理 HTML 原先残留的手写旧版 og:* / twitter:* 标签，防止失效的旧图如 cabinet-01.png 干扰 LinkedIn/Facebook 抓取
+  2. 自动为 canonical / og:url 目录路径补全末尾斜杠 "/"，避免触发 GitHub Pages 301 跳转
+  3. 补齐 og:image:secure_url、og:image:width、og:image:height，提升 LinkedIn Post Inspector 识别率
+  4. 按仓库名/站点目录自动匹配专属 og:image（根目录 + 所有多语言子目录统一生效）
+  5. 命令行 --repo / --image / --site-url 一键覆盖
+  6. 保留「精确文件 > 目录前缀 > 仓库默认图 > 自动抓图 > LOGO_URL 兜底」完整优先级
 ）
 
 用法示例:
     # 1. 自动根据当前目录（仓库文件夹名）匹配 REPO_OG_IMAGES 与 REPO_SITE_URLS
-    python add_og_and_schema-v6.py --dry-run
-    python add_og_and_schema-v6.py
+    python add_og_and_schema-v7.py --dry-run
+    python add_og_and_schema-v7.py --check-image
 
     # 2. 手动指定目标目录、仓库名和专属分享图（覆盖根目录及所有子目录）
-    python add_og_and_schema-v6.py --dir ./125Kw-261kWh-cabinet --image https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/assets/konjabess.png
+    python add_og_and_schema-v7.py --dir ./125kW-261kWh-Struction-Layout-Introduction --image https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/assets/konjabess.png
 
     # 3. 仅指定仓库键名，使用脚本内 REPO_OG_IMAGES 配置
-    python add_og_and_schema-v6.py --dir ./docs --repo 125Kw-261kWh-cabinet
+    python add_og_and_schema-v7.py --dir ./docs --repo 125Kw-261kWh-cabinet
 """
 
 import argparse
@@ -115,7 +118,11 @@ def extract_canonical(content: str, file_path: Path, root_dir: Path, site_url: s
     for pat in patterns:
         m = re.search(pat, content, flags=re.IGNORECASE)
         if m and m.group(1).strip():
-            return m.group(1).strip()
+            found = m.group(1).strip()
+            # 目录路径自动补全末尾斜杠，避免触发 GitHub Pages 301 跳转
+            if not found.endswith("/") and not re.search(r"\.[a-zA-Z0-9]+$", found):
+                found += "/"
+            return found
 
     base = site_url.rstrip("/")
     rel_posix = file_path.relative_to(root_dir).as_posix()
@@ -174,14 +181,11 @@ def extract_best_page_image(content: str, page_url: str, site_url: str, root_dir
     return LOGO_URL, "LOGO_FALLBACK"
 
 
-
-
 def check_local_image_path(og_image_url: str, root_dir: Path, site_url: str) -> tuple[bool, str]:
     """检查 og:image 在本地目录中是否存在（仅对同站 URL 进行本地路径映射检查）。"""
     clean_url = og_image_url.split("?", 1)[0].strip()
     clean_site = site_url.rstrip("/")
 
-    # 匹配仓库子路径前缀，例如 https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/assets/...
     if clean_url.startswith(clean_site + "/"):
         rel = clean_url[len(clean_site) + 1 :]
         candidate = root_dir / rel
@@ -189,7 +193,6 @@ def check_local_image_path(og_image_url: str, root_dir: Path, site_url: str) -> 
             return True, f"本地存在: {candidate}"
         return False, f"本地缺失: {candidate}"
 
-    # 尝试从 /assets/ 或 assets/ 提取相对路径
     if "/assets/" in clean_url:
         rel_assets = "assets/" + clean_url.split("/assets/", 1)[1]
         candidate = root_dir / rel_assets
@@ -198,6 +201,7 @@ def check_local_image_path(og_image_url: str, root_dir: Path, site_url: str) -> 
         return False, f"本地缺失(assets映射): {candidate}"
 
     return True, "外部/非同站 URL（跳过本地文件检查）"
+
 
 def resolve_og_image(
     content: str,
@@ -262,6 +266,9 @@ def build_seo_block(title: str, description: str, page_url: str, site_url: str, 
         f'  <meta property="og:description" content="{esc_desc}" />',
         f'  <meta property="og:url" content="{esc_url}" />',
         f'  <meta property="og:image" content="{esc_og_image}" />',
+        f'  <meta property="og:image:secure_url" content="{esc_og_image}" />',
+        '  <meta property="og:image:width" content="1200" />',
+        '  <meta property="og:image:height" content="630" />',
         "  <!-- Twitter / X Card -->",
         '  <meta name="twitter:card" content="summary_large_image" />',
         f'  <meta name="twitter:title" content="{esc_title}" />',
@@ -277,8 +284,18 @@ def build_seo_block(title: str, description: str, page_url: str, site_url: str, 
 
 
 def remove_existing_block(content: str) -> str:
+    # 1. 移除脚本自己生成的区块
     pattern = re.escape(MARKER_START) + r".*?" + re.escape(MARKER_END) + r"\s*"
-    return re.sub(pattern, "", content, flags=re.DOTALL)
+    content = re.sub(pattern, "", content, flags=re.DOTALL)
+
+    # 2. 移除 HTML 里原本手写的旧 og:* 和 twitter:* 标签（防止失效的旧图残留）
+    content = re.sub(
+        r'\s*<meta[^>]+(?:property=["\']og:[^"\']+["\']|name=["\']twitter:[^"\']+["\'])[^>]*>\s*',
+        "\n",
+        content,
+        flags=re.IGNORECASE,
+    )
+    return content
 
 
 def process_html_file(
