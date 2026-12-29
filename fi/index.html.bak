@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="fi" dir="ltr" data-lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KONJA 125 kW / 261 kWh nestejäähdytteinen C&amp;I-akkuenergiavarasto (BESS) | EPC- ja asentajatiedot</title>
+  <meta name="description" content="Tutustu KONJA POWER KJ-BESS-125-261L -malliin: 125 kW / 261 kWh nestejäähdytteinen C&amp;I-akkuenergiavarasto 314 Ah LFP-kennoilla, 125 kW:n PCS-invertterillä, aerosolitulensammutuksella, älykkäällä EMS-järjestelmällä ja eurooppalaisella verkkostandardien mukaisuudella (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta name="keywords" content="125kW 261kWh BESS, C&amp;I energiavarastokaappi, nestejäähdytteinen akkukaappi, KONJA POWER, KJ-BESS-125-261L, LFP 314Ah, kaupallinen akkuvarasto Eurooppa, EPC BESS tiedot, PV-varaston latauksen integrointi" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://konjabess.com/125Kw-261kWh-cabinet/fi/" />
+  <link rel="icon" href="../favicon.ico" type="image/x-icon" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="product" />
+  <meta property="og:site_name" content="KONJA POWER" />
+  <meta property="og:title" content="KONJA 125 kW / 261 kWh nestejäähdytteinen C&amp;I-akkuenergiavarasto (BESS) | EPC- ja asentajatiedot" />
+  <meta property="og:description" content="Kaikki yhdessä -tyyppinen 125 kW / 261 kWh nestejäähdytteinen energiavarastojärjestelmä, joka on suunniteltu eurooppalaisille EPC-toimijoille, aurinkosähköasentajille ja yrityskohteille." />
+  <meta property="og:url" content="https://konjabess.com/125Kw-261kWh-cabinet/fi/" />
+  <meta property="og:image" content="../assets/cabinet-01.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KONJA 125 kW / 261 kWh nestejäähdytteinen C&amp;I-akkuenergiavarasto" />
+  <meta name="twitter:description" content="Nimellisenergia 261,248 kWh, 125 kW PCS, 314Ah LFP, IP55, EN 50549-1 / VDE 4105 / CEI-016/021 -yhteensopiva." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            konjaCyan: '#2CD8D5',
+            konjaLavender: '#C5C1FF',
+            konjaRose: '#FFBAC3',
+            footerDark: '#020617'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="../css/custom.css" />
+    <!-- KONJA_SEO_OG_SCHEMA_START -->
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Konja Power" />
+  <meta property="og:title" content="KONJA 125 kW / 261 kWh nestejäähdytteinen C&amp;I-akkuenergiavarasto (BESS) | EPC- ja asentajatiedot" />
+  <meta property="og:description" content="Tutustu KONJA POWER KJ-BESS-125-261L -malliin: 125 kW / 261 kWh nestejäähdytteinen C&amp;I-akkuenergiavarasto 314 Ah LFP-kennoilla, 125 kW:n PCS-invertterillä, aerosolitulensammutuksella, älykkäällä EMS-järjestelmällä ja eurooppalaisella verkkostandardien mukaisuudella (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta property="og:url" content="https://konjabess.com/125Kw-261kWh-cabinet/fi/" />
+  <meta property="og:image" content="https://konjabess.com/assets/cabinet-01.png" />
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KONJA 125 kW / 261 kWh nestejäähdytteinen C&amp;I-akkuenergiavarasto (BESS) | EPC- ja asentajatiedot" />
+  <meta name="twitter:description" content="Tutustu KONJA POWER KJ-BESS-125-261L -malliin: 125 kW / 261 kWh nestejäähdytteinen C&amp;I-akkuenergiavarasto 314 Ah LFP-kennoilla, 125 kW:n PCS-invertterillä, aerosolitulensammutuksella, älykkäällä EMS-järjestelmällä ja eurooppalaisella verkkostandardien mukaisuudella (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta name="twitter:image" content="https://konjabess.com/assets/cabinet-01.png" />
+  <!-- Schema.org Organization + sameAs -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Konja Power",
+  "url": "https://konjabess.com",
+  "logo": "https://konjabess.com/assets/logo.png",
+  "sameAs": [
+    "https://www.konjapower.com",
+    "https://www.facebook.com/KONJABESS",
+    "https://www.instagram.com/konjapowerbess",
+    "https://www.linkedin.com/in/konjapower",
+    "https://www.youtube.com/@KONJAPOWER",
+    "https://x.com/konjapower",
+    "https://www.tiktok.com/@KONJAPOWER"
+  ]
+}
+  </script>
+  <!-- KONJA_SEO_OG_SCHEMA_END -->
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="glass-nav sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="https://konjabess.com" class="flex items-center gap-2.5 shrink-0" aria-label="KONJA POWER Etusivu">
+        <img src="../assets/logo.png" alt="KONJA POWER Logo" class="h-8 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#product" class="hover:text-slate-900 transition-colors">Yleiskatsaus</a>
+        <a href="#cooling" class="hover:text-slate-900 transition-colors">Nestejäähdytys</a>
+        <a href="#fire" class="hover:text-slate-900 transition-colors">Paloturvallisuus</a>
+        <a href="#pcs" class="hover:text-slate-900 transition-colors">HV-laatikko &amp; PCS</a>
+        <a href="#ems" class="hover:text-slate-900 transition-colors">EMS &amp; Pilvi</a>
+        <a href="#specs" class="hover:text-slate-900 transition-colors">Tekniset tiedot</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="relative">
+          <button id="langSwitcherBtn" type="button" aria-expanded="false" aria-haspopup="true"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white/85 hover:bg-white text-sm font-medium text-slate-700 shadow-sm transition">
+            <span id="currentLangFlag" class="text-base leading-none">🇫🇮</span>
+            <span id="currentLangCode" class="text-xs font-semibold tracking-wide">FI</span>
+            <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div id="langDropdownMenu"
+               class="lang-dropdown-menu hidden absolute right-0 mt-2 w-56 p-1.5 rounded-xl bg-white border border-slate-200 shadow-xl z-50">
+          </div>
+        </div>
+
+        <a href="#inquiry" class="hidden sm:inline-flex items-center px-4 py-2 rounded-xl text-sm btn-brand-gradient">
+          Pyydä tarjous
+        </a>
+
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Vaihda valikkoa">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200/70 bg-white/95 backdrop-blur-md px-4 py-4 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#product" class="block py-2 hover:text-teal-600">Yleiskatsaus</a>
+      <a href="#cooling" class="block py-2 hover:text-teal-600">Nestejäähdytys</a>
+      <a href="#fire" class="block py-2 hover:text-teal-600">Paloturvallisuus</a>
+      <a href="#pcs" class="block py-2 hover:text-teal-600">HV-laatikko &amp; PCS</a>
+      <a href="#ems" class="block py-2 hover:text-teal-600">EMS &amp; Pilvi</a>
+      <a href="#specs" class="block py-2 hover:text-teal-600">Tekniset tiedot</a>
+      <a href="#inquiry" class="block mt-2 text-center py-2.5 rounded-xl btn-brand-gradient">Pyydä tarjous</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="relative overflow-hidden py-16 lg:py-24 bg-white bg-tech-grid">
+      <div class="ambient-blob blob-cyan w-96 h-96 -top-24 -left-24" data-parallax="-0.06"></div>
+      <div class="ambient-blob blob-lavender w-[30rem] h-[30rem] top-12 right-0" data-parallax="0.05"></div>
+      <div class="ambient-blob blob-rose w-80 h-80 bottom-0 left-1/3" data-parallax="-0.04"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-slate-200/80 shadow-sm text-xs font-semibold text-slate-700">
+            <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+            Malli: KJ-BESS-125-261L &bull; C&amp;I nestejäähdytteinen All-in-One
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-slate-900">
+            125 kW / 261 kWh <br />
+            <span class="text-brand-gradient">Nestejäähdytteinen C&amp;I BESS</span> -kaappi
+          </h1>
+          <p class="text-lg text-slate-600 max-w-2xl leading-relaxed">
+            Suunniteltu eurooppalaisille ja kansainvälisille EPC-toimijoille, aurinkosähköasentajille sekä yrityskohteille. Integroi viisi 166,4 V:n 314 Ah LFP-moduulia (<strong>261,248 kWh</strong> nimellisenergia), <strong>125 kW PCS-invertterin</strong>, älykkään nestejäähdytyksen, aerosolitulensammutuksen sekä pilvivalmiin EMS-järjestelmän kompaktiin <strong>1,35 m&sup2;</strong> IP55-kokoiseen jalustaan.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#inquiry" class="px-6 py-3.5 rounded-xl text-sm sm:text-base btn-brand-gradient">
+              Pyydä tuotelehti ja tarjous
+            </a>
+            <a href="#specs" class="px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold bg-white/90 border border-slate-200 text-slate-800 hover:bg-white shadow-sm transition">
+              Näytä tekniset tiedot
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6">
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">261,2<span class="text-sm font-medium text-slate-500"> kWh</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Nimellisenergia (1P260S)</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">125<span class="text-sm font-medium text-slate-500"> kW</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Maks. 137,5 kW On-Grid</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">&gt;8000</div>
+              <div class="text-xs text-slate-500 mt-0.5">Sykliä @ 70% EOL</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">1,35<span class="text-sm font-medium text-slate-500"> m&sup2;</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Kompakti IP55-jalusta</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md parallax-item" data-parallax="0.03">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 flex items-center justify-center bg-gradient-to-br from-white/95 via-white/75 to-slate-50/80">
+              <img src="../assets/cabinet-01.png" alt="KONJA POWER 125 kW 261 kWh nestejäähdytteinen C&amp;I BESS -kaappi" class="w-full h-auto max-h-[460px] object-contain drop-shadow-2xl" />
+            </div>
+            <div class="mt-4 grid grid-cols-3 gap-3">
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-01.png" alt="Vasemmanpuoleinen näkymä" class="h-16 w-full object-contain" /></div>
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-02.png" alt="Etunäkymä" class="h-16 w-full object-contain" /></div>
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-03.png" alt="Oikeanpuoleinen näkymä" class="h-16 w-full object-contain" /></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 1: PRODUCT INFORMATION (BALANCED 5:7 LAYOUT) ==================== -->
+    <section id="product" class="section-tinted py-20 lg:py-24 overflow-hidden">
+      <div class="ambient-blob blob-cyan w-72 h-72 -right-24 top-16 opacity-20"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">01 &bull; Järjestelmäarkkitehtuuri</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Integroitu kaappiasettelu ja keskeiset moduulit</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Akkuklusteri yhdistää viisi 166,4 V:n 314 Ah LFP-akkumoduulia, yhden korkeajännitelootan ja 125 kW:n kaksisuuntaisen PCS-invertterin yhteen huollettavaan koteloon – tukeen jopa 12 yksikön rinnakkaislaajennusta.
+          </p>
+        </div>
+
+        <!-- Balanced 5:7 split: constrained height on portrait image + rich structured cards on right -->
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-stretch reveal">
+          <!-- Left Image Column (5/12) with fixed clean aspect ratio & overlay caption -->
+          <div class="lg:col-span-5 flex flex-col">
+            <div class="glass-card-static rounded-3xl p-4 h-full flex flex-col justify-between bg-white/95">
+              <div class="relative rounded-2xl overflow-hidden bg-slate-100 flex-1 flex items-center justify-center min-h-[380px] lg:min-h-0">
+                <img src="../assets/ppt-01.jpg" alt="KONJA 125 kW / 261 kWh BESS -kaapin sisäinen rakenne"
+                     class="w-full h-full max-h-[540px] object-cover object-center" />
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent p-5">
+                  <div class="flex flex-wrap items-center justify-between gap-2 text-white">
+                    <div>
+                      <div class="text-xs uppercase tracking-wider text-teal-300 font-semibold">Sisänäkymä</div>
+                      <div class="text-sm font-bold">KJ-BESS-125-261L All-in-One</div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/15 backdrop-blur border border-white/25">
+                      1000 &times; 2250 &times; 1350 mm
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <!-- Subtle bottom metric bar matching right column height -->
+              <div class="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-slate-100 text-center">
+                <div>
+                  <div class="text-sm font-bold text-slate-900">1P260S</div>
+                  <div class="text-[11px] text-slate-500">Topologia</div>
+                </div>
+                <div class="border-x border-slate-100">
+                  <div class="text-sm font-bold text-slate-900">2 500 kg</div>
+                  <div class="text-[11px] text-slate-500">Yksikköpaino</div>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-teal-600">Jopa 12&times;</div>
+                  <div class="text-[11px] text-slate-500">Rinnakkaisyksikköä</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Structured Architecture Cards (7/12) -->
+          <div class="lg:col-span-7 flex flex-col justify-between gap-4">
+            <div class="grid sm:grid-cols-2 gap-4 flex-1">
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-teal-50 text-teal-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">5 &times; LFP-akkumoduulia</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Viisi päällekkäin sijoitettua 166,4 V / 314 Ah LiFePO4-moduulia (kukin 52,2 kWh), jotka tuottavat yhteensä <strong>261,248 kWh</strong> klusterienergiaa korkealla lämpövakaudella ja pitkällä käyttöiällä.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-teal-700">
+                  3,2 V / 314 Ah kennot &bull; 90 % DoD
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-indigo-50 text-indigo-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Etupaneelin hallintalaitteet</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Hyvin erottuvat <strong>POWER</strong>-, <strong>RUN</strong>- ja <strong>ALM</strong>-merkkivalot yhdistettynä helposti saavutettavaan hätäpysäytyskytkimeen nopeaa turvatoimintaa varten.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-indigo-700">
+                  Huolto yhdeltä puolelta
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-purple-50 text-purple-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Tehtaalla esijohdotettu integrointi</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Yhdistää HV-laatikon, 125 kW:n PCS-invertterin, nestejäähdytysputkiston, ilmankuivaimen, aerosolitulensammutuksen, EMS-ohjaimen ja Acrel-sähkömittarin yhteen plug-and-play-kaappiin.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-purple-700">
+                  Vähemmän työtä työmaalla
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-rose-50 text-rose-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Ulkokestävyys</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Säänkestävä <strong>IP55</strong>-kotelointi C3-korroosionestopinnoitteella (C4 valinnainen), suunniteltu luotettavaan ulkokäyttöön lämpötila-alueella <strong>&minus;20&deg;C &hellip; +50&deg;C</strong>.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-rose-700">
+                  IP55 &bull; C3 / C4 valinnainen &bull; 3 000 m korkeus
+                </div>
+              </div>
+            </div>
+
+            <!-- Horizontal Component Checklist Bar to fill height harmoniously -->
+            <div class="glass-card rounded-2xl p-5 bg-white/90">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Sisäänrakennetut alijärjestelmät</div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-y-2 gap-x-4 text-xs font-medium text-slate-700">
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Nestejäähdytysyksikkö</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Lämpö- ja savutunnistimet</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Aerosolitulensammutus</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Paikallinen SCADA-näyttö</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Ilmankuivainmoduuli</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Vedenupotustunnistin</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Korkeajänniteloota (BCU)</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>125 kW PCS-invertteri</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Acrel ADL400 -mittari</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: LIQUID COOLING & DEHUMIDIFICATION ==================== -->
+    <section id="cooling" class="section-gradient-soft py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-indigo-600">02 &bull; Lämmönhallinta</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Älykäs nestejäähdytys ja kosteudenhallinta</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Yli 40 % parempi lämmönpoistotehokkuus verrattuna ilmajäähdytysratkaisuihin. Kennojen lämpötilaero pidetään enintään arvossa <strong>&le;3&deg;C</strong> akun käyttöiän ja luotettavuuden maksimoimiseksi.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-02.jpg" alt="Nestejäähdytysyksikkö" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Nestejäähdytysyksikkö</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Reaaliaikainen suljetun kierron ohjaus</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">
+                Valvoo kennojen lämpötiloja jatkuvasti. Kynnysarvojen ylittyessä kiertopumput siirtävät jäähdytysnestettä kylmälevyjen läpi ja säätävät tuulettimien/pumpun nopeutta dynaamisesti energian säästämiseksi.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-03.jpg" alt="Jäähdytyksen kynnysarvot" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; Parametriasetukset</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Täysin automaattiset kynnysarvot</h3>
+              <ul class="text-sm text-slate-600 mt-2 space-y-2 flex-1">
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Jäähdytyksen aktivointi</span><strong class="text-slate-900">29&deg;C</strong></li>
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Lämmityksen aktivointi</span><strong class="text-slate-900">12&deg;C</strong></li>
+                <li class="flex justify-between"><span>Toimintatila</span><strong class="text-teal-700">Täysin automaattinen</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-04.jpg" alt="Puolijohdeilmankuivain" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-pink-600 uppercase">03 &bull; Ilmankuivain</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Kondenssiveden hallinta tarpeen mukaan</h3>
+              <ul class="text-sm text-slate-600 mt-2 space-y-2 flex-1">
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Kosteuden käynnistys</span><strong class="text-slate-900">70 % RH</strong></li>
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Kosteuden pysäytys</span><strong class="text-slate-900">50 % RH</strong></li>
+                <li class="flex justify-between"><span>Lämmityskynnys</span><strong class="text-slate-900">5&deg;C</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 glass-card rounded-2xl p-6 grid md:grid-cols-12 gap-6 items-center reveal">
+          <div class="md:col-span-4 flex gap-3">
+            <img src="../assets/ppt-05.jpg" alt="SoluKing SK-E50-B jäähdytysneste" class="w-1/2 h-32 object-cover rounded-xl border border-slate-200 shadow-sm" />
+            <img src="../assets/ppt-06.jpg" alt="Puhdas deionisoitu jäähdytysneste" class="w-1/2 h-32 object-cover rounded-xl border border-slate-200 shadow-sm" />
+          </div>
+          <div class="md:col-span-8">
+            <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full mb-2">Jäätymispiste &minus;40&deg;C</span>
+            <h4 class="font-bold text-lg text-slate-900">Erityinen BESS-jäähdytysneste (SoluKing SK-E50-B)</h4>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              Sisältää <strong>deionisoitua vettä</strong>, <strong>pH-/korroosion- ja saostumisenestoaineita</strong> sekä <strong>glykolipohjaisia pakkasnesteitä</strong>, jotka takaavat pitkän aikavälin kemiallisen vakauden vaativissa ilmasto-olosuhteissa. Puhdas, öljytön jäähdytysneste ehkäisee lietteen kertymistä, joka voisi tukkia tarkat nestejäähdytyskanavat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: FIRE PROTECTION ==================== -->
+    <section id="fire" class="py-20 lg:py-24 bg-white relative bg-tech-grid">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-rose-600">03 &bull; Monitasoinen turvallisuus</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Aktiivinen paloturvallisuusjärjestelmä</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Redundantti lämpö- ja savunilmaisu yhdessä automaattisen aerosolitulensammutuksen kanssa kattaa koko akkuklusterin nopeaa ja jäännöksetöntä reagointia varten.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-07.jpg" alt="Lämpötunnistin" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">01 &bull; Lämpötunnistin</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Jatkuva lämpötilan valvonta</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Sisäänrakennetut termoelementti- ja termistorianturit tarkkailevat ympäristön lämpötilaa ja laukaisevat välittömästi hälytyksen tai sammutuksen kynnysarvon ylittyessä.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-08.jpg" alt="Savutunnistin" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">02 &bull; Savutunnistin</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Optinen hiukkastunnistus</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Tunnistaa varhaisen vaiheen savuhiukkaset ja lähettää välittömiä hälytyssignaaleja EMS-järjestelmälle ja hätävarmistuslukoille.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-09.jpg" alt="Palonsammutuslaite aerosoli" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">03 &bull; Aerosolisammutus</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Koko klusterin kattava aerosoli</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Kun tulipalosignaali on varmistettu, CE-sertifioitu aerosorigeneraattori (tiheys 100 g/m&sup3;, käyttöikä 10 vuotta) peittää akkuklusterin automaattisesti.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: HV BOX & PCS ==================== -->
+    <section id="pcs" class="section-tinted py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">04 &bull; Tehoelektroniikka</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Korkeajänniteloota &amp; 125 kW PCS-invertteri</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Saumaton verkon PQ-ohjaus ja millisekuntiluokan off-grid VF -kytkentä sisäänrakennetulla esilatauksella, eristysvalvonnalla ja monivaiheisella vikojen eristyksellä.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-slate-100"><img src="../assets/ppt-10.jpg" alt="Korkeajänniteloota BCU:lla" class="w-full h-full object-cover" /></div>
+            <div class="p-6 sm:p-8 flex-1">
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Korkeajänniteloota (BCU)</span>
+              <h3 class="text-xl font-bold text-slate-900 mt-1">Turvallinen tehonsyöttö ja eristys</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Integroi akunohjausyksikön (BCU) esilatauksen virranrajoituksella korkeajännitepiikkien estämiseksi käynnistyksen aikana. Koordinoi BMS:n kanssa reaaliajassa kennojen jännitteen, lämpötilan ja virran valvonnassa – katkaisee virran välittömästi sulakkeilla ja releillä ylivirta-, oikosulku- tai eristyspoikkeavuuksien ilmetessä.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-slate-100"><img src="../assets/ppt-11.jpg" alt="125 kW PCS-invertteri" class="w-full h-full object-cover" /></div>
+            <div class="p-6 sm:p-8 flex-1">
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; 125 kW kaksisuuntainen PCS</span>
+              <h3 class="text-xl font-bold text-slate-900 mt-1">AC/DC-muunnos ja verkkotuki</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Tukee pätö- ja loistehon säätöä (PQ-ohjaus) verkkosidonnaisessa tilassa huippukuormien tasaamiseen ja arbitraasiin. Siirtyy off-grid VF -tilaan millisekunneissa sähkökatkon aikana, tullen toimeen 100 % epäsymmetrisellä kuormituksella ja saavuttaen &lt;3 % THDi-arvon täydellä kuormalla.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: EMS & CLOUD PLATFORM ==================== -->
+    <section id="ems" class="section-gradient-soft py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-indigo-600">05 &bull; Digitaalinen älykkyys</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">EMS, paikallinen SCADA ja pilvialusta</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Tekoälyoptimoitu ajoitus maksimoi sijoitetun pääoman tuoton (ROI) huippu-/matalasähkötariffien, aurinkosähkön oman kulutuksen ja tehomaksunhallinnan kautta – sekä paikallisesti että etänä.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-12.jpg" alt="EMS-teollisuuskontrolleri" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">EMS-ohjainmoduuli</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Kerää reaaliaikaista BMS-, PCS- ja anturitietoa. Suorittaa dynaamisesti lataus-/purkustrategioita ja integroituu paloturvallisuus- ja verkkolukkoihin.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-14.jpg" alt="Paikallinen SCADA-kosketusnäyttö" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">Paikallinen SCADA-kosketusnäyttö</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Oveen asennettu teollisuusnäyttö energian virtauksen visualisointiin, kennojen jännitteen/lämpötilan seurantaan, manuaaliseen ohjaukseen ja käyttöönottoon paikan päällä.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-13.jpg" alt="iEMS-pilvialustan hallintapaneeli" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">iEMS-pilvialusta</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Keskitetty laitekannan valvonta, tuottoraportit, etädiagnostiikka ja automaattiset kunnossapitoilmoitukset Modbus TCP/RTU-, MQTT- ja HTTP-protokollien kautta.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: POWER DISTRIBUTION & FULL SPECS ==================== -->
+    <section id="specs" class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">06 &bull; Sähkönjakelu ja tekniset tiedot</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Sähkönjakelu ja tekniset tiedot</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Tarkka kaksisuuntainen mittaus ja vesitiiviys yhdistettynä täydelliseen eurooppalaiseen verkkosääntöjenmukaisuuteen.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 mb-12 reveal">
+          <div class="glass-card rounded-2xl p-6 flex flex-col sm:flex-row gap-5 items-center">
+            <img src="../assets/ppt-16.jpg" alt="Vedenupotustunnistin" class="w-full sm:w-36 h-36 object-cover rounded-xl shrink-0 border border-slate-100" />
+            <div>
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Vedenupotustunnistin</span>
+              <h3 class="font-bold text-slate-900 text-lg mt-1">Tulva- ja vuotosuojaus</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Laukaisee äänimerkin/visuaaliset hälytykset, pilvi-ilmoitukset ja automaattisen virrankatkaisun vesikontaktissa sähkövaarojen ehkäisemiseksi.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-6 flex flex-col sm:flex-row gap-5 items-center">
+            <img src="../assets/ppt-15.jpg" alt="Acrel ADL400 -sähkömittari" class="w-full sm:w-36 h-36 object-cover rounded-xl shrink-0 border border-slate-100" />
+            <div>
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; Sähkömittari (ADL400)</span>
+              <h3 class="font-bold text-slate-900 text-lg mt-1">Laskutustason energianseuranta</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Tallentaa verkosta otetun ja verkkoon syötetyn lataus-/purkuenergian tarkkaa tariffiselvitystä ja tehokkuusanalyysiä varten.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card-static rounded-3xl overflow-hidden reveal">
+          <div class="px-6 py-4 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-base">KJ-BESS-125-261L &mdash; Tekniset parametrit</h3>
+            <span class="text-xs px-2.5 py-1 rounded-full bg-teal-500/20 text-teal-300 border border-teal-400/30">EU-verkkostandardivalmis</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left spec-table">
+              <tbody class="divide-y divide-slate-200/70">
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Akkuparametrit</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700 w-1/2">Nimellisenergia</td><td class="px-6 py-3 text-slate-900 font-semibold">261 kWh (261,248 kWh nimellinen)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Kennon tekniset tiedot</td><td class="px-6 py-3 text-slate-900">3,2 V / 314 Ah, LFP</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Järjestelmän kokoonpano</td><td class="px-6 py-3 text-slate-900">1P260S (5 &times; 166,4 V 314 Ah moduulia)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Nimellisjännite / alue</td><td class="px-6 py-3 text-slate-900">832 V / 728&ndash;949 V</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Nimellinen C-nopeus / DoD</td><td class="px-6 py-3 text-slate-900">0,5C / 90 % DoD</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Käyttöikä (syklit)</td><td class="px-6 py-3 text-slate-900">&gt;8 000 sykliä @ 70 % EOL</td></tr>
+
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Vaihtovirtaparametrit (On-Grid / Off-Grid)</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Nimellis-/maksimiteho (On-Grid)</td><td class="px-6 py-3 text-slate-900 font-semibold">125 kW / 137,5 kW</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Nimellisjännite / taajuus</td><td class="px-6 py-3 text-slate-900">380/400 V, 50/60 Hz (3P4W)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Nimellisvirta / tehokerroin</td><td class="px-6 py-3 text-slate-900">180 A / &minus;1 &hellip; +1</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">THDi (täysi kuorma) / THDv (Off-Grid)</td><td class="px-6 py-3 text-slate-900">&le;3% / &le;3% (lineaarinen kuorma)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Epäsymmetrisen kuorman sietokyky</td><td class="px-6 py-3 text-slate-900">100 %</td></tr>
+
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Järjestelmä ja vaatimustenmukaisuus</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Järjestelmän hyötysuhde</td><td class="px-6 py-3 text-slate-900">&gt;87% (@0,5P, 25&deg;C)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Jäähdytysmenetelmä</td><td class="px-6 py-3 text-slate-900">Akku: Nestejäähdytys | PCS: Ilmajäähdytys</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Kotelointi- / korroosioluokka</td><td class="px-6 py-3 text-slate-900">IP55 / C3 (C4 valinnainen)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Käyttölämpötila / kosteus / korkeus</td><td class="px-6 py-3 text-slate-900">&minus;20&deg;C~+50&deg;C / 0~95 % RH / 3 000 m (tehon alennus &gt;2 000 m)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Kommunikointiprotokollat</td><td class="px-6 py-3 text-slate-900">Modbus TCP, Modbus RTU, MQTT, HTTP</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Mitat (L &times; K &times; S) / paino</td><td class="px-6 py-3 text-slate-900">1000 &times; 2250 &times; 1350 mm / 2 500 kg</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Takuuaika</td><td class="px-6 py-3 text-slate-900">5 vuotta vakio</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Verkkostandardien mukaisuus</td><td class="px-6 py-3 text-slate-900">EN 50549-1, EN 61000-6-2, EN 62477-1, NRS 097-2-1, VDE 4105:2018, VDE 0124-100:2020, G99 (PL, NL, BE, GR, SE jne.)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Järjestelmäsertifikaatit</td><td class="px-6 py-3 text-slate-900">IEC 62619, IEC 62477, IEC 61000, UN 38.3, CEI-016/021</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INQUIRY & CONTACT (#inquiry) ==================== -->
+    <section id="inquiry" class="section-gradient-soft py-20 lg:py-24 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start reveal">
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs font-bold tracking-widest uppercase text-teal-600">B2B-tiedustelu ja tarjous</span>
+              <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Keskustele insinööritiimimme kanssa</h2>
+              <p class="text-slate-600 mt-3 leading-relaxed">
+                Pyydä hankekohtainen hinnoittelu, piirikaaviot, EU-verkkosertifikaatit tai rinnakkaisjärjestelmän mitoitus tulevaan C&amp;I-asennukseesi.
+              </p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">Suora sähköposti</div>
+                  <a href="mailto:Tim@konjapower.com" class="font-semibold text-slate-900 hover:text-teal-600">Tim@konjapower.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">WhatsApp</div>
+                  <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-emerald-600">+86 180 3344 5030</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">Virallinen verkkosivusto</div>
+                  <a href="https://www.konjapower.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-indigo-600">https://www.konjapower.com</a>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-500 leading-relaxed">
+              <strong>Vastauslupaus:</strong> Kaikki B2B-tiedustelut saavat omistautuneen insinööri- ja kaupallisen vastauksen <strong>24 työtunnin kuluessa</strong> (CET/CST-päällekkäinen tuki).
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="b2bInquiryForm" action="https://formspree.io/f/xzegkvpe" method="POST"
+                  class="glass-card-static rounded-3xl p-6 sm:p-8 space-y-5 bg-white/95">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" />
+              <input type="hidden" name="_subject" value="Uusi B2B-tiedustelu - KONJA 125kW/261kWh BESS" />
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="company" class="block text-sm font-medium text-slate-700 mb-1.5">Yrityksen nimi *</label>
+                  <input id="company" name="company" type="text" required placeholder="esim. SolarTech GmbH"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+                <div>
+                  <label for="country" class="block text-sm font-medium text-slate-700 mb-1.5">Maa / alue *</label>
+                  <input id="country" name="country" type="text" required placeholder="esim. Suomi, Saksa, Italia"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="requirement" class="block text-sm font-medium text-slate-700 mb-1.5">Projektin vaatimus (kW / kWh) *</label>
+                  <select id="requirement" name="requirement" required
+                          class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm">
+                    <option value="">Valitse kapasiteetti...</option>
+                    <option value="1x 125kW / 261kWh">1&times; Kaappi (125 kW / 261 kWh)</option>
+                    <option value="2-4x 250-500kW / 522-1044kWh">2&ndash;4&times; Kaappia (522&ndash;1 044 kWh)</option>
+                    <option value="5-12x Parallel (up to 3.13MWh)">5&ndash;12&times; Rinnakkain (jopa 3,13 MWh)</option>
+                    <option value="Custom Utility / MWh Project">Mukautettu C&amp;I- / MWh-hanke</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-medium text-slate-700 mb-1.5">Työsähköposti *</label>
+                  <input id="email" name="email" type="email" required placeholder="nimi@yritys.com"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="phone" class="block text-sm font-medium text-slate-700 mb-1.5">WhatsApp / Puhelinnumero *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="+358 ..."
+                       class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Lisätiedot (valinnainen)</label>
+                <textarea id="message" name="message" rows="3" placeholder="Tavoiteaikataulu, verkkokoodivaatimukset tai asennusskenaario..."
+                          class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm"></textarea>
+              </div>
+
+              <button id="submitBtn" type="submit" class="w-full py-3.5 rounded-xl text-sm sm:text-base btn-brand-gradient cursor-pointer">
+                Lähetä B2B-tiedustelu
+              </button>
+
+              <div id="formStatus" class="hidden" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER (#020617) ==================== -->
+  <footer class="site-footer py-14 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+        <div class="md:col-span-6 space-y-3">
+          <a href="https://konjabess.com" class="inline-flex items-center" aria-label="KONJA POWER Etusivu"><img src="../assets/logo.png" alt="KONJA POWER Logo" class="h-8 w-auto object-contain brightness-0 invert" /></a>
+          <p class="text-sm text-slate-400">Shenzhen Konja Green Power Technology Co., Ltd.</p>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            1st Fl, Bldg A2, Bay Area Future Science &amp; Tech Park, Longgang Dist, Shenzhen, 518116, Kiina
+          </p>
+        </div>
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <div class="text-white font-semibold mb-2">Navigointi</div>
+          <a href="#product" class="block text-slate-400 hover:text-white transition">Tuotteen yleiskatsaus</a>
+          <a href="#cooling" class="block text-slate-400 hover:text-white transition">Nestejäähdytys</a>
+          <a href="#fire" class="block text-slate-400 hover:text-white transition">Paloturvallisuus</a>
+          <a href="#pcs" class="block text-slate-400 hover:text-white transition">HV-laatikko &amp; PCS</a>
+          <a href="#ems" class="block text-slate-400 hover:text-white transition">EMS &amp; Pilvi</a>
+          <a href="#specs" class="block text-slate-400 hover:text-white transition">Tekniset tiedot</a>
+        </div>
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <div class="text-white font-semibold mb-2">Yhteystiedot</div>
+          <a href="mailto:Tim@konjapower.com" class="block text-slate-400 hover:text-white transition">Tim@konjapower.com</a>
+          <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" class="block text-slate-400 hover:text-white transition">+86 180 3344 5030</a>
+          <a href="https://www.konjapower.com" target="_blank" rel="noopener noreferrer" class="block text-slate-400 hover:text-white transition">www.konjapower.com</a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        
+        <div id="shared-links-container"></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- KONJA_SHARED_LINKS_BLOCK_START -->
+  <section id="konja-shared-links-section" class="border-t border-slate-800 bg-slate-950 text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-wrap items-center gap-2">
+      <span id="konja-shared-links-title" class="text-xs font-semibold text-slate-500 mr-1">Related Landing Pages</span>
+      <div id="konja-shared-links-list" class="flex flex-wrap gap-2"></div>
+    </div>
+  </section>
+  <script src="https://konjabess.com/shared/links.js"></script>
+  <script>
+    (function () {
+      var htmlEl = document.documentElement;
+      var lang = (htmlEl.getAttribute("data-lang") || htmlEl.getAttribute("lang") || "en").split("-")[0].toLowerCase();
+      var registry = window.KONJA_SHARED_LINKS;
+      if (!registry) return;
+      var pack = registry[lang] || registry.en;
+      if (!pack) return;
+      var titleEl = document.getElementById("konja-shared-links-title");
+      var listEl = document.getElementById("konja-shared-links-list");
+      if (titleEl && pack.title) titleEl.textContent = pack.title;
+      if (listEl && Array.isArray(pack.items)) {
+        listEl.innerHTML = pack.items
+          .map(function (item) {
+            return '<a href="' + item.href + '" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-600 text-xs text-slate-300 hover:text-white transition-colors">' + item.label + '</a>';
+          })
+          .join("");
+      }
+    })();
+  </script>
+  <!-- KONJA_SHARED_LINKS_BLOCK_END -->
+
+  <!-- ==================== FLOATING ACTION BUTTONS ==================== -->
+  <div class="floating-actions fixed bottom-6 right-6 z-40 flex flex-col gap-3">
+    <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" aria-label="Keskustele WhatsAppissa"
+       class="whatsapp-float w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-lg flex items-center justify-center transition transform hover:scale-110">
+      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+    </a>
+    <a href="#inquiry" aria-label="Siirry kyselylomakkeeseen"
+       class="w-12 h-12 rounded-full btn-brand-gradient shadow-lg flex items-center justify-center transition transform hover:scale-110">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/languages.js"></script>
+  <script src="../js/i18n/fi.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

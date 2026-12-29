@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ga" dir="ltr" data-lang="ga">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabinet Stórála Fuinnimh C&amp;I Leachtfhuaraithe KONJA 125kW / 261kWh | Sonraíochtaí EPC &amp; Suiteálaí</title>
+  <meta name="description" content="Déan iniúchadh ar KONJA POWER KJ-BESS-125-261L: cabinet stórála fuinnimh ceallraí C&amp;I leachtfhuaraithe 125kW / 261kWh le cealla LFP 314Ah, PCS 125kW, cosaint dóiteáin aerasóil, EMS cliste, agus comhlíonadh eangaí Eorpaí (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta name="keywords" content="125kW 261kWh BESS, cabinet stórála fuinnimh C&amp;I, cabinet ceallraí leachtfhuaraithe, KONJA POWER, KJ-BESS-125-261L, LFP 314Ah, stóráil ceallraí tráchtála san Eoraip, sonraíochtaí EPC BESS, comhtháthú muirir stórála PV" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://konjabess.com/125Kw-261kWh-cabinet/ga/" />
+  <link rel="icon" href="../favicon.ico" type="image/x-icon" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="product" />
+  <meta property="og:site_name" content="KONJA POWER" />
+  <meta property="og:title" content="Cabinet Stórála Fuinnimh C&amp;I Leachtfhuaraithe KONJA 125kW / 261kWh | Sonraíochtaí EPC &amp; Suiteálaí" />
+  <meta property="og:description" content="Córas stórála fuinnimh leachtfhuaraithe uile-i-neamh 125kW / 261kWh atá deartha do chuideachtaí EPC Eorpacha, suiteálaithe PV, agus saoráidí C&amp;I." />
+  <meta property="og:url" content="https://konjabess.com/125kW-261kWh-cabinet/ga/" />
+  <meta property="og:image" content="../assets/cabinet-01.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cabinet BESS C&amp;I Leachtfhuaraithe KONJA 125kW / 261kWh" />
+  <meta name="twitter:description" content="Fuinneamh rátáilte 261.248 kWh, PCS 125 kW, LFP 314Ah, IP55, comhlíontach le EN 50549-1 / VDE 4105 / CEI-016/021." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            konjaCyan: '#2CD8D5',
+            konjaLavender: '#C5C1FF',
+            konjaRose: '#FFBAC3',
+            footerDark: '#020617'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="../css/custom.css" />
+    <!-- KONJA_SEO_OG_SCHEMA_START -->
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Konja Power" />
+  <meta property="og:title" content="Cabinet Stórála Fuinnimh C&amp;I Leachtfhuaraithe KONJA 125kW / 261kWh | Sonraíochtaí EPC &amp; Suiteálaí" />
+  <meta property="og:description" content="Déan iniúchadh ar KONJA POWER KJ-BESS-125-261L: cabinet stórála fuinnimh ceallraí C&amp;I leachtfhuaraithe 125kW / 261kWh le cealla LFP 314Ah, PCS 125kW, cosaint dóiteáin aerasóil, EMS cliste, agus comhlíonadh eangaí Eorpaí (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta property="og:url" content="https://konjabess.com/125Kw-261kWh-cabinet/ga/" />
+  <meta property="og:image" content="https://konjabess.com/assets/cabinet-01.png" />
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cabinet Stórála Fuinnimh C&amp;I Leachtfhuaraithe KONJA 125kW / 261kWh | Sonraíochtaí EPC &amp; Suiteálaí" />
+  <meta name="twitter:description" content="Déan iniúchadh ar KONJA POWER KJ-BESS-125-261L: cabinet stórála fuinnimh ceallraí C&amp;I leachtfhuaraithe 125kW / 261kWh le cealla LFP 314Ah, PCS 125kW, cosaint dóiteáin aerasóil, EMS cliste, agus comhlíonadh eangaí Eorpaí (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta name="twitter:image" content="https://konjabess.com/assets/cabinet-01.png" />
+  <!-- Schema.org Organization + sameAs -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Konja Power",
+  "url": "https://konjabess.com",
+  "logo": "https://konjabess.com/assets/logo.png",
+  "sameAs": [
+    "https://www.konjapower.com",
+    "https://www.facebook.com/KONJABESS",
+    "https://www.instagram.com/konjapowerbess",
+    "https://www.linkedin.com/in/konjapower",
+    "https://www.youtube.com/@KONJAPOWER",
+    "https://x.com/konjapower",
+    "https://www.tiktok.com/@KONJAPOWER"
+  ]
+}
+  </script>
+  <!-- KONJA_SEO_OG_SCHEMA_END -->
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="glass-nav sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="https://konjabess.com" class="flex items-center gap-2.5 shrink-0" aria-label="Baile KONJA POWER">
+        <img src="../assets/logo.png" alt="Lógó KONJA POWER" class="h-8 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#product" class="hover:text-slate-900 transition-colors">Forbhreathnú</a>
+        <a href="#cooling" class="hover:text-slate-900 transition-colors">Fuaraíocht Leachta</a>
+        <a href="#fire" class="hover:text-slate-900 transition-colors">Sábháilteacht Dóiteáin</a>
+        <a href="#pcs" class="hover:text-slate-900 transition-colors">Bosca HV &amp; PCS</a>
+        <a href="#ems" class="hover:text-slate-900 transition-colors">EMS &amp; Scamall</a>
+        <a href="#specs" class="hover:text-slate-900 transition-colors">Sonraíochtaí</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="relative">
+          <button id="langSwitcherBtn" type="button" aria-expanded="false" aria-haspopup="true"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white/85 hover:bg-white text-sm font-medium text-slate-700 shadow-sm transition">
+            <span id="currentLangFlag" class="text-base leading-none">🇮🇪</span>
+            <span id="currentLangCode" class="text-xs font-semibold tracking-wide">GA</span>
+            <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div id="langDropdownMenu"
+               class="lang-dropdown-menu hidden absolute right-0 mt-2 w-56 p-1.5 rounded-xl bg-white border border-slate-200 shadow-xl z-50">
+          </div>
+        </div>
+
+        <a href="#inquiry" class="hidden sm:inline-flex items-center px-4 py-2 rounded-xl text-sm btn-brand-gradient">
+          Faigh Sleipiú
+        </a>
+
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Scoránaigh an Roghchlár">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200/70 bg-white/95 backdrop-blur-md px-4 py-4 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#product" class="block py-2 hover:text-teal-600">Forbhreathnú</a>
+      <a href="#cooling" class="block py-2 hover:text-teal-600">Fuaraíocht Leachta</a>
+      <a href="#fire" class="block py-2 hover:text-teal-600">Sábháilteacht Dóiteáin</a>
+      <a href="#pcs" class="block py-2 hover:text-teal-600">Bosca HV &amp; PCS</a>
+      <a href="#ems" class="block py-2 hover:text-teal-600">EMS &amp; Scamall</a>
+      <a href="#specs" class="block py-2 hover:text-teal-600">Sonraíochtaí</a>
+      <a href="#inquiry" class="block mt-2 text-center py-2.5 rounded-xl btn-brand-gradient">Faigh Sleipiú</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="relative overflow-hidden py-16 lg:py-24 bg-white bg-tech-grid">
+      <div class="ambient-blob blob-cyan w-96 h-96 -top-24 -left-24" data-parallax="-0.06"></div>
+      <div class="ambient-blob blob-lavender w-[30rem] h-[30rem] top-12 right-0" data-parallax="0.05"></div>
+      <div class="ambient-blob blob-rose w-80 h-80 bottom-0 left-1/3" data-parallax="-0.04"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-slate-200/80 shadow-sm text-xs font-semibold text-slate-700">
+            <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+            Mionsamhail: KJ-BESS-125-261L &bull; Uile-i-neamh Leachtfhuaraithe C&amp;I
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-slate-900">
+            125kW / 261kWh <br />
+            <span class="text-brand-gradient">Cabinet BESS Leachtfhuaraithe C&amp;I</span>
+          </h1>
+          <p class="text-lg text-slate-600 max-w-2xl leading-relaxed">
+            Deartha do chuideachtaí EPC Eorpacha &amp; domhanda, suiteálaithe PV, agus saoráidí tráchtála. Ag comhtháthú cúig mhodúl LFP 166.4V 314Ah (fuinneamh rátáilte <strong>261.248 kWh</strong>), <strong>PCS 125 kW</strong>, fuaraíocht leachta chliste, cosaint dóiteáin aerasóil, agus EMS réidh don scamall i lorg coise IP55 dlúth <strong>1.35 m&sup2;</strong>.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#inquiry" class="px-6 py-3.5 rounded-xl text-sm sm:text-base btn-brand-gradient">
+              Iarr Bileog Sonraí &amp; Sleipiú
+            </a>
+            <a href="#specs" class="px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold bg-white/90 border border-slate-200 text-slate-800 hover:bg-white shadow-sm transition">
+              Féach ar na Sonraíochtaí Teicniúla
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6">
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">261.2<span class="text-sm font-medium text-slate-500"> kWh</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Fuinneamh Rátáilte (1P260S)</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">125<span class="text-sm font-medium text-slate-500"> kW</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Uasmhéid 137.5 kW Ar an Eangach</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">&gt;8000</div>
+              <div class="text-xs text-slate-500 mt-0.5">Timthriall @ 70% EOL</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">1.35<span class="text-sm font-medium text-slate-500"> m&sup2;</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Lorg Coise IP55 Dlúth</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md parallax-item" data-parallax="0.03">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 flex items-center justify-center bg-gradient-to-br from-white/95 via-white/75 to-slate-50/80">
+              <img src="../assets/cabinet-01.png" alt="Cabinet BESS Leachtfhuaraithe KONJA POWER 125kW 261kWh" class="w-full h-auto max-h-[460px] object-contain drop-shadow-2xl" />
+            </div>
+            <div class="mt-4 grid grid-cols-3 gap-3">
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-01.png" alt="Radharc Clé" class="h-16 w-full object-contain" /></div>
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-02.png" alt="Radharc Tosaigh" class="h-16 w-full object-contain" /></div>
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-03.png" alt="Radharc Deas" class="h-16 w-full object-contain" /></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 1: PRODUCT INFORMATION (BALANCED 5:7 LAYOUT) ==================== -->
+    <section id="product" class="section-tinted py-20 lg:py-24 overflow-hidden">
+      <div class="ambient-blob blob-cyan w-72 h-72 -right-24 top-16 opacity-20"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">01 &bull; Ailtireacht an Chórais</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Leagan Amach an Chabinéid &amp; Modúil Lárnacha</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Comhcheanglaíonn an braisle ceallraí cúig mhodúl ceallraí LFP 166.4V 314Ah, bosca ardéitnis amháin, agus inverter PCS dé-threorach 125 kW taobh istigh d'imfhálú amháin atá furasta a sheirbhísiú – ag tacú le leathnú comhthreomhar de up to 12 aonad.
+          </p>
+        </div>
+
+        <!-- Balanced 5:7 split: constrained height on portrait image + rich structured cards on right -->
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-stretch reveal">
+          <!-- Left Image Column (5/12) with fixed clean aspect ratio & overlay caption -->
+          <div class="lg:col-span-5 flex flex-col">
+            <div class="glass-card-static rounded-3xl p-4 h-full flex flex-col justify-between bg-white/95">
+              <div class="relative rounded-2xl overflow-hidden bg-slate-100 flex-1 flex items-center justify-center min-h-[380px] lg:min-h-0">
+                <img src="../assets/ppt-01.jpg" alt="Leagan Amach Inmheánach Cabinet BESS KONJA 125kW/261kWh"
+                     class="w-full h-full max-h-[540px] object-cover object-center" />
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent p-5">
+                  <div class="flex flex-wrap items-center justify-between gap-2 text-white">
+                    <div>
+                      <div class="text-xs uppercase tracking-wider text-teal-300 font-semibold">Radharc Inmheánach</div>
+                      <div class="text-sm font-bold">KJ-BESS-125-261L Uile-i-neamh</div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/15 backdrop-blur border border-white/25">
+                      1000 &times; 2250 &times; 1350 mm
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <!-- Subtle bottom metric bar matching right column height -->
+              <div class="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-slate-100 text-center">
+                <div>
+                  <div class="text-sm font-bold text-slate-900">1P260S</div>
+                  <div class="text-[11px] text-slate-500">Topolaíocht</div>
+                </div>
+                <div class="border-x border-slate-100">
+                  <div class="text-sm font-bold text-slate-900">2,500 kg</div>
+                  <div class="text-[11px] text-slate-500">Meáchan Aonaid</div>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-teal-600">Suas le 12&times;</div>
+                  <div class="text-[11px] text-slate-500">Aonaid Chomhthreomhara</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Structured Architecture Cards (7/12) -->
+          <div class="lg:col-span-7 flex flex-col justify-between gap-4">
+            <div class="grid sm:grid-cols-2 gap-4 flex-1">
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-teal-50 text-teal-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">5 &times; Modúl Ceallraí LFP</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Cúig mhodúl cruachta 166.4V / 314Ah LiFePO4 (52.2 kWh an ceann) a sholáthraíonn fuinneamh iomlán braisle <strong>261.248 kWh</strong> le cobhsaíocht theirmeach ard agus saol seirbhíse fada.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-teal-700">
+                  Cealla 3.2V / 314Ah &bull; 90% DoD
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-indigo-50 text-indigo-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Rialuithe Painéil Tosaigh</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Soilse táscaire ard-infheictheachta <strong>POWER</strong>, <strong>RUN</strong>, agus <strong>ALM</strong> péireáilte le lasc Stad Éigeandála atá furasta a rochtain le haghaidh freagairt sábháilteachta gasta ar an láthair.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-indigo-700">
+                  Rochtain Seirbhíse Taobh Amháin
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-purple-50 text-purple-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Comhtháthú Réamh-Sreangaithe sa Monarcha</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Comhcheanglaíonn sé an bosca HV, inverter PCS 125 kW, píobaireacht fuaraithe leachta, dífhluichitheoir, cosaint dóiteáin aerasóil, rialtóir EMS, agus méadar cumhachta Acrel i gcabinet amháin breiseán-agus-imirt.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-purple-700">
+                  Sreangú Ar an Láthair EPC Laghdaithe
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-rose-50 text-rose-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Marthanacht Lasmuigh</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Imfhálú aimsir-dhíonach <strong>IP55</strong> le bratú frith-chreimthe C3 (C4 roghnach), deartha le haghaidh oibriú iontaofa lasmuigh ó <strong>&minus;20&deg;C go +50&deg;C</strong>.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-rose-700">
+                  IP55 &bull; C3 / C4 Roghnach &bull; Airde 3,000 m
+                </div>
+              </div>
+            </div>
+
+            <!-- Horizontal Component Checklist Bar to fill height harmoniously -->
+            <div class="glass-card rounded-2xl p-5 bg-white/90">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Seicliosta Fo-chórais Tógtha Isteach</div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-y-2 gap-x-4 text-xs font-medium text-slate-700">
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Aonad Fuaraíochta Leachta</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Brathadóirí Teasa &amp; Deataigh</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Múchadh Dóiteáin Aerasóil</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Scáileán SCADA Áitiúil</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Modúl Dífhluichitheora</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Braiteoir Tumtha Uisce</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Bosca Ardéitnis (BCU)</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Inverter PCS 125kW</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Méadar Acrel ADL400</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: LIQUID COOLING & DEHUMIDIFICATION ==================== -->
+    <section id="cooling" class="section-gradient-soft py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-indigo-600">02 &bull; Bainistíocht Teirmeach</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Fuaraíocht Leachta Chliste &amp; Rialú Taise</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Éifeachtúlacht diomailte teasa os cionn 40% níos airde ná réitigh aerfhuaraithe, ag teorannú difreálach teochta na gceall go dtí díreach <strong>&le;3&deg;C</strong> chun saol timthrialla agus iontaofacht na ceallraí a uasmhéadú.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-02.jpg" alt="Aonad Fuaraíochta Leachta" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Aonad Fuaraíochta Leachta</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Rialú Lúb Dúnta Am Real</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">
+                Monatóireacht leanúnach ar theochtaí na gceall. Nuair a sholaítear na tairseacha, spreagann caidéil scaipeadh fuaraithe trí phlátaí fuara agus déanann siad luas an lucht leanúna/na caidéil a choigeartú go dinimiciúil chun fuinneamh a shábháil.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-03.jpg" alt="Paraiméadair Tairsí Fuaraíochta" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; Socruithe Paraiméadair</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Tairseacha Lán-Uathoibríocha</h3>
+              <ul class="text-sm text-slate-600 mt-2 space-y-2 flex-1">
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Gníomhachtú fuaraíochta</span><strong class="text-slate-900">29&deg;C</strong></li>
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Gníomhachtú téimh</span><strong class="text-slate-900">12&deg;C</strong></li>
+                <li class="flex justify-between"><span>Mód oibríochta</span><strong class="text-teal-700">Lán-Uathoibríoch</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-04.jpg" alt="Dífhluichitheoir Leathsheoltóra" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-pink-600 uppercase">03 &bull; Dífhluichitheoir</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Rialú Comhdhlúthaithe Ar Éileamh</h3>
+              <ul class="text-sm text-slate-600 mt-2 space-y-2 flex-1">
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Tús taise</span><strong class="text-slate-900">70% RH</strong></li>
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Stop taise</span><strong class="text-slate-900">50% RH</strong></li>
+                <li class="flex justify-between"><span>Tairsí téimh</span><strong class="text-slate-900">5&deg;C</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 glass-card rounded-2xl p-6 grid md:grid-cols-12 gap-6 items-center reveal">
+          <div class="md:col-span-4 flex gap-3">
+            <img src="../assets/ppt-05.jpg" alt="Fuaraí SoluKing SK-E50-B" class="w-1/2 h-32 object-cover rounded-xl border border-slate-200 shadow-sm" />
+            <img src="../assets/ppt-06.jpg" alt="Fuaraí Dí-ianaithe Glan" class="w-1/2 h-32 object-cover rounded-xl border border-slate-200 shadow-sm" />
+          </div>
+          <div class="md:col-span-8">
+            <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full mb-2">Pointe Reo &minus;40&deg;C</span>
+            <h4 class="font-bold text-lg text-slate-900">Fuaraí Tiomnaithe BESS (SoluKing SK-E50-B)</h4>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              Foraithe le <strong>uisce dí-ianaithe</strong>, <strong>coscairí pH/chreimthe/scála</strong>, agus <strong>gníomhairí frithreo gliceóil</strong> lena chinntiú go bhfuil cobhsaíocht cheimiceach fhadtéarmach ann ar fud aeráidí foircneacha. Cuireann fuaraí glan saor ó ola cosc ar thaiscí dríodair ar féidir leo bealaí beachtais an fhuaraithe leachta a bhac.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: FIRE PROTECTION ==================== -->
+    <section id="fire" class="py-20 lg:py-24 bg-white relative bg-tech-grid">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-rose-600">03 &bull; Sábháilteacht Ilchiseal</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Córas Cosanta Dóiteáin Gníomhach</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Braiteacht theirmeach agus deataigh iomarcach péireáilte le múchadh uathoibríoch aerasóil a chumhdaíonn an bhraisle cheallraí ar fad le haghaidh freagairt gasta, saor ó iarmhar.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-07.jpg" alt="Braiteoir Teasa" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">01 &bull; Braiteoir Teasa</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Braiteacht Teirmeach Leanúnach</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Déanann braiteoirí teirmeachúpla/teirmisteora tógtha monatóireacht ar theocht an timpeallachta agus spreagann siad aláraim nó múchadh dóiteáin láithreach nuair a sháraítear tairseacha.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-08.jpg" alt="Braiteoir Deataigh" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">02 &bull; Braiteoir Deataigh</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Braiteacht Cháithníní Optúla</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Braitheann sé cáithníní deataigh luathchéime agus cuireann sé comharthaí foláirimh an-ghasta chuig an EMS agus idirghlasanna freagartha éigeandála.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-09.jpg" alt="Gineadóir Aerasóil Múchta Dóiteáin" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">03 &bull; Múchadh Aerasóil</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Clúdach Aerasóil Braisle Iomláin</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Nuair a dhearbhaítear comhartha dóiteáin, déanann an gineadóir aerasóil le deimhniú CE (dlús 100g/m&sup3;, saol seirbhíse 10 mbliana) an bhraisle cheallraí a chlúdach go huathoibríoch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: HV BOX & PCS ==================== -->
+    <section id="pcs" class="section-tinted py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">04 &bull; Leictreonaic Chumhachta</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Bosca Ardéitnis &amp; Inverter PCS 125kW</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Rialú PQ gan uaim ar an eangach agus athrú VF as-eangach i milleasoicind le réamh-mhuirearú ionsuite, monatóireacht inslithe, agus aonrú lochtanna ilchiseal.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-slate-100"><img src="../assets/ppt-10.jpg" alt="Bosca Ardéitnis le BCU" class="w-full h-full object-cover" /></div>
+            <div class="p-6 sm:p-8 flex-1">
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Bosca Ardéitnis (BCU)</span>
+              <h3 class="text-xl font-bold text-slate-900 mt-1">Seachadadh Sábháilte Cumhachta &amp; Aonrú</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Comhtháthaíonn sé an tAonad Rialaithe Ceallraí (BCU) le teorannú srutha réamh-mhuirir chun borrthaí ardéitnis a chosc le linn tosaithe. Déanann sé comhordú leis an BMS i bhfíor-am chun monatóireacht a dhéanamh ar voltas ceall, teocht, agus sruth – ag dícheangal láithreach trí fiúsanna agus selelí ar ródshruthaí, gearrchiorcaid, nó aimhrialtachtaí inslithe.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-slate-100"><img src="../assets/ppt-11.jpg" alt="Inverter PCS 125kW" class="w-full h-full object-cover" /></div>
+            <div class="p-6 sm:p-8 flex-1">
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; PCS Dé-threorach 125kW</span>
+              <h3 class="text-xl font-bold text-slate-900 mt-1">Tiontú AC/DC &amp; Tacaíocht Eangaí</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Tacaíonn sé le rialú cumhachta gníomhaí/frithghníomhaí (rialú PQ) i mód ceangailte leis an eangach le haghaidh gearradh buaice agus arbitrage. Athraíonn sé go mód VF as-eangach laistigh de mhilleasoicind le linn briseadh eangaí, ag tacú le cumas ualaigh neamhchothromaithe 100% agus THDi &lt;3% ag lán-ualach.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: EMS & CLOUD PLATFORM ==================== -->
+    <section id="ems" class="section-gradient-soft py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-indigo-600">05 &bull; Faisnéis Dhigiteach</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">EMS, SCADA Áitiúil &amp; Ardán Scamall</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Uasmhéadaíonn sceidealú le optimú AI an ROI thar taraifí buaice/lasmuigh den bhuaice, féin-ídiú gréine, agus bainistíocht táille éilimh – go háitiúil agus go cianda.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-12.jpg" alt="Rialtóir Tionscail EMS" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">Modúl Rialaitheora EMS</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Bailíonn sé sonraí BMS, PCS, agus braiteora i bhfíor-am. Cuireann sé straitéisí muirir/scaoilte i gcrích go dinimiciúil agus comhtháthaíonn sé le sábháilteacht dóiteáin &amp; idirghlasanna eangaí.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-14.jpg" alt="Scáileán Tadhaill SCADA Áitiúil" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">Scáileán Tadhaill SCADA Áitiúil</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Taispeáint tionscail suite ar an doras le haghaidh amhairc ar shruthaí fuinnimh beo, monatóireacht ar voltas/teocht cheall, rialú láimhe, agus coimisiúnú ar an láthair.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-13.jpg" alt="Deais Ardán Scamall iEMS" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">Ardán Scamall iEMS</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Monatóireacht lárnaithe ar an bhflít, tuairisciú brabúis, diagnóisic chianda, agus aláraim uathoibrithe O&amp;M trí Modbus TCP/RTU, MQTT, agus HTTP.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: POWER DISTRIBUTION & FULL SPECS ==================== -->
+    <section id="specs" class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">06 &bull; Dáileadh &amp; Bileog Sonraí</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Dáileadh Cumhachta &amp; Sonraíochtaí Teicniúla</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Méadruithe dé-threoracha cruinne agus cosaint in aghaidh uisce isteach péireáilte le comhlíonadh iomlán chód eangaí na hEorpa.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 mb-12 reveal">
+          <div class="glass-card rounded-2xl p-6 flex flex-col sm:flex-row gap-5 items-center">
+            <img src="../assets/ppt-16.jpg" alt="Braiteoir Tumtha Uisce" class="w-full sm:w-36 h-36 object-cover rounded-xl shrink-0 border border-slate-100" />
+            <div>
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Braiteoir Tumtha Uisce</span>
+              <h3 class="font-bold text-slate-900 text-lg mt-1">Cosaint ar Thuilte &amp; Gearradh Sceite</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Spreagann sé aláraim sofhreagracha/amhairc, fógraí scamall, agus gearradh uathoibríoch cumhachta ar theagmháil uisce chun guaiseacha leictreacha a chosc.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-6 flex flex-col sm:flex-row gap-5 items-center">
+            <img src="../assets/ppt-15.jpg" alt="Méadar Leictreachais Acrel ADL400" class="w-full sm:w-36 h-36 object-cover rounded-xl shrink-0 border border-slate-100" />
+            <div>
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; Méadar Leictreachais (ADL400)</span>
+              <h3 class="font-bold text-slate-900 text-lg mt-1">Rianú Fuinnimh Grád-Socraithe</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Taifeadann sé fuinneamh muirir/scaoilte a tharraingítear ón eangach agus a sheoltar ar ais chuici le haghaidh socruithe taraife cruinne agus tairbhe anailíse éifeachtúlachta.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card-static rounded-3xl overflow-hidden reveal">
+          <div class="px-6 py-4 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-base">KJ-BESS-125-261L &mdash; Paraiméadair Teicniúla</h3>
+            <span class="text-xs px-2.5 py-1 rounded-full bg-teal-500/20 text-teal-300 border border-teal-400/30">Réidh do Chód Eangaí AE</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left spec-table">
+              <tbody class="divide-y divide-slate-200/70">
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Paraiméadair Cheallraí</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700 w-1/2">Fuinneamh Ainmniúil</td><td class="px-6 py-3 text-slate-900 font-semibold">261 kWh (261.248 kWh rátáilte)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Sonraíocht Cheall</td><td class="px-6 py-3 text-slate-900">3.2V / 314Ah, LFP</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Cumraíocht an Chórais</td><td class="px-6 py-3 text-slate-900">1P260S (5 &times; modúl 166.4V 314Ah)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Voltas Ainmniúil / Raon</td><td class="px-6 py-3 text-slate-900">832V / 728&ndash;949V</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">C-Rate Rátáilte / DoD</td><td class="px-6 py-3 text-slate-900">0.5C / 90% DoD</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Saol Timthrialla</td><td class="px-6 py-3 text-slate-900">&gt;8,000 timthriall @ 70% EOL</td></tr>
+
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Paraiméadair AC (Ar an Eangach / As an Eangach)</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Cumhacht Rátáilte / Uasmhéid (Ar an Eangach)</td><td class="px-6 py-3 text-slate-900 font-semibold">125 kW / 137.5 kW</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Voltas AC Rátáilte / Minicíocht</td><td class="px-6 py-3 text-slate-900">380/400V, 50/60 Hz (3P4W)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Sruth Rátáilte / Fachtóir Cumhachta</td><td class="px-6 py-3 text-slate-900">180A / &minus;1 go +1</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">THDi (Lán-Ualach) / THDv (As an Eangach)</td><td class="px-6 py-3 text-slate-900">&le;3% / &le;3% (ualach líneach)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Cumas Ualaigh Neamhchothromaithe</td><td class="px-6 py-3 text-slate-900">100%</td></tr>
+
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Córas &amp; Comhlíonadh</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Éifeachtúlacht an Chórais</td><td class="px-6 py-3 text-slate-900">&gt;87% (@0.5P, 25&deg;C)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Modh Fuaraíochta</td><td class="px-6 py-3 text-slate-900">Ceallraí: Fuaraíocht Leachta | PCS: Aerfhuarú</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Aicme Cosanta / Creimthe</td><td class="px-6 py-3 text-slate-900">IP55 / C3 (C4 Roghnach)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Teocht Oibriúcháin / Taise / Airde</td><td class="px-6 py-3 text-slate-900">&minus;20&deg;C~+50&deg;C / 0~95% RH / 3,000m (lagaíocht &gt;2,000m)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Prótacail Chumarsáide</td><td class="px-6 py-3 text-slate-900">Modbus TCP, Modbus RTU, MQTT, HTTP</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Toisí (W&times;H&times;D) / Meáchan</td><td class="px-6 py-3 text-slate-900">1000 &times; 2250 &times; 1350 mm / 2,500 kg</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Tréimhse Bharántais</td><td class="px-6 py-3 text-slate-900">5 Bliana Caighdeánach</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Comhlíonadh Chód Eangaí</td><td class="px-6 py-3 text-slate-900">EN 50549-1, EN 61000-6-2, EN 62477-1, NRS 097-2-1, VDE 4105:2018, VDE 0124-100:2020, G99 (PL, NL, BE, GR, SE, etc.)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Deimhnithe an Chórais</td><td class="px-6 py-3 text-slate-900">IEC 62619, IEC 62477, IEC 61000, UN 38.3, CEI-016/021</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INQUIRY & CONTACT (#inquiry) ==================== -->
+    <section id="inquiry" class="section-gradient-soft py-20 lg:py-24 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start reveal">
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs font-bold tracking-widest uppercase text-teal-600">Fiosrúchán B2B &amp; Sleipiú</span>
+              <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Labhair Le Ár bhFoireann Innealtóireachta</h2>
+              <p class="text-slate-600 mt-3 leading-relaxed">
+                Iarr praghsáil a bhaineann go sonrach le tionscadal, léaráidí aonlíne, deimhnithe eangaí AE, nó méid córais chomhthreomhara le haghaidh do shuiteála C&amp;I atá le teacht.
+              </p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">Ríomhphost Díreach</div>
+                  <a href="mailto:Tim@konjapower.com" class="font-semibold text-slate-900 hover:text-teal-600">Tim@konjapower.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">WhatsApp</div>
+                  <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-emerald-600">+86 180 3344 5030</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">Suíomh Gréasáin Oifigiúil</div>
+                  <a href="https://www.konjapower.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-indigo-600">https://www.konjapower.com</a>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-500 leading-relaxed">
+              <strong>Gealltanas Freagartha:</strong> Gheobhaidh gach fiosrúchán B2B freagra tiomnaithe innealtóireachta &amp; tráchtála laistigh de <strong>24 uair an chloig gnó</strong> (tacaíocht forluí CET/CST).
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="b2bInquiryForm" action="https://formspree.io/f/xzegkvpe" method="POST"
+                  class="glass-card-static rounded-3xl p-6 sm:p-8 space-y-5 bg-white/95">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" />
+              <input type="hidden" name="_subject" value="New B2B Inquiry - KONJA 125kW/261kWh BESS" />
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="company" class="block text-sm font-medium text-slate-700 mb-1.5">Ainm na Cuideachta *</label>
+                  <input id="company" name="company" type="text" required placeholder="e.g. SolarTech GmbH"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+                <div>
+                  <label for="country" class="block text-sm font-medium text-slate-700 mb-1.5">Tír / Réigiún *</label>
+                  <input id="country" name="country" type="text" required placeholder="e.g. Germany, Italy, Poland"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="requirement" class="block text-sm font-medium text-slate-700 mb-1.5">Riachtanas Tionscadail (kW / kWh) *</label>
+                  <select id="requirement" name="requirement" required
+                          class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm">
+                    <option value="">Roghnaigh an cumas...</option>
+                    <option value="1x 125kW / 261kWh">1&times; Cabinet (125 kW / 261 kWh)</option>
+                    <option value="2-4x 250-500kW / 522-1044kWh">2&ndash;4&times; Cabinets (522&ndash;1,044 kWh)</option>
+                    <option value="5-12x Parallel (up to 3.13MWh)">5&ndash;12&times; Comhthreomhar (suas le 3.13 MWh)</option>
+                    <option value="Custom Utility / MWh Project">Tionscadal Saincheaptha C&amp;I / MWh</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-medium text-slate-700 mb-1.5">Ríomhphost Gnó *</label>
+                  <input id="email" name="email" type="email" required placeholder="name@company.com"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="phone" class="block text-sm font-medium text-slate-700 mb-1.5">WhatsApp / Fón *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="+49 ..."
+                       class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Nótaí Breise (Roghnach)</label>
+                <textarea id="message" name="message" rows="3" placeholder="Sprioc-am seachadta, riachtanais chód eangaí, nó cás-staidéar suiteála..."
+                          class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm"></textarea>
+              </div>
+
+              <button id="submitBtn" type="submit" class="w-full py-3.5 rounded-xl text-sm sm:text-base btn-brand-gradient cursor-pointer">
+                Cuir Fiosrúchán B2B isteach
+              </button>
+
+              <div id="formStatus" class="hidden" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER (#020617) ==================== -->
+  <footer class="site-footer py-14 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+        <div class="md:col-span-6 space-y-3">
+          <a href="https://konjabess.com" class="inline-flex items-center" aria-label="Baile KONJA POWER"><img src="../assets/logo.png" alt="Lógó KONJA POWER" class="h-8 w-auto object-contain brightness-0 invert" /></a>
+          <p class="text-sm text-slate-400">Shenzhen Konja Green Power Technology Co., Ltd.</p>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            1st Fl, Bldg A2, Bay Area Future Science &amp; Tech Park, Longgang Dist, Shenzhen, 518116, An tSín
+          </p>
+        </div>
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <div class="text-white font-semibold mb-2">Nascleanúint</div>
+          <a href="#product" class="block text-slate-400 hover:text-white transition">Forbhreathnú Táirge</a>
+          <a href="#cooling" class="block text-slate-400 hover:text-white transition">Fuaraíocht Leachta</a>
+          <a href="#fire" class="block text-slate-400 hover:text-white transition">Cosaint Dóiteáin</a>
+          <a href="#pcs" class="block text-slate-400 hover:text-white transition">Bosca HV &amp; PCS</a>
+          <a href="#ems" class="block text-slate-400 hover:text-white transition">EMS &amp; Scamall</a>
+          <a href="#specs" class="block text-slate-400 hover:text-white transition">Sonraíochtaí Teicniúla</a>
+        </div>
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <div class="text-white font-semibold mb-2">Teagmháil</div>
+          <a href="mailto:Tim@konjapower.com" class="block text-slate-400 hover:text-white transition">Tim@konjapower.com</a>
+          <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" class="block text-slate-400 hover:text-white transition">+86 180 3344 5030</a>
+          <a href="https://www.konjapower.com" target="_blank" rel="noopener noreferrer" class="block text-slate-400 hover:text-white transition">www.konjapower.com</a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        
+        <div id="shared-links-container"></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- KONJA_SHARED_LINKS_BLOCK_START -->
+  <section id="konja-shared-links-section" class="border-t border-slate-800 bg-slate-950 text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-wrap items-center gap-2">
+      <span id="konja-shared-links-title" class="text-xs font-semibold text-slate-500 mr-1">Related Landing Pages</span>
+      <div id="konja-shared-links-list" class="flex flex-wrap gap-2"></div>
+    </div>
+  </section>
+  <script src="https://konjabess.com/shared/links.js"></script>
+  <script>
+    (function () {
+      var htmlEl = document.documentElement;
+      var lang = (htmlEl.getAttribute("data-lang") || htmlEl.getAttribute("lang") || "en").split("-")[0].toLowerCase();
+      var registry = window.KONJA_SHARED_LINKS;
+      if (!registry) return;
+      var pack = registry[lang] || registry.en;
+      if (!pack) return;
+      var titleEl = document.getElementById("konja-shared-links-title");
+      var listEl = document.getElementById("konja-shared-links-list");
+      if (titleEl && pack.title) titleEl.textContent = pack.title;
+      if (listEl && Array.isArray(pack.items)) {
+        listEl.innerHTML = pack.items
+          .map(function (item) {
+            return '<a href="' + item.href + '" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-600 text-xs text-slate-300 hover:text-white transition-colors">' + item.label + '</a>';
+          })
+          .join("");
+      }
+    })();
+  </script>
+  <!-- KONJA_SHARED_LINKS_BLOCK_END -->
+
+  <!-- ==================== FLOATING ACTION BUTTONS ==================== -->
+  <div class="floating-actions fixed bottom-6 right-6 z-40 flex flex-col gap-3">
+    <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" aria-label="Comhrá ar WhatsApp"
+       class="whatsapp-float w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-lg flex items-center justify-center transition transform hover:scale-110">
+      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+    </a>
+    <a href="#inquiry" aria-label="Léim chuig an bhFoirm Fiosrúcháin"
+       class="w-12 h-12 rounded-full btn-brand-gradient shadow-lg flex items-center justify-center transition transform hover:scale-110">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/languages.js"></script>
+  <script src="../js/i18n/ga.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

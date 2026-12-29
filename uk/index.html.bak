@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="uk" dir="ltr" data-lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KONJA 125kW / 261kWh Шафа промислової системи зберігання енергії з рідинним охолодженням | Характеристики для EPC та інсталяторів</title>
+  <meta name="description" content="Дізнайтеся про KONJA POWER KJ-BESS-125-261L: промислова шафа зберігання енергії на 125кВт / 261кВт·год з рідинним охолодженням, елементами LFP 314Ah, перетворювачем PCS 125кВт, аерозольним пожежогасінням, інтелектуальною системою керування енергією (EMS) та відповідністю європейським стандартам мережі (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta name="keywords" content="125кВт 261кВт·год BESS, промислова шафа зберігання енергії, шафа акумуляторів з рідинним охолодженням, KONJA POWER, KJ-BESS-125-261L, LFP 314Ah, комерційне зберігання енергії Європа, технічні характеристики BESS для EPC, інтеграція зарядки СЕС" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://konjabess.com/125Kw-261kWh-cabinet/uk/" />
+  <link rel="icon" href="../favicon.ico" type="image/x-icon" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="product" />
+  <meta property="og:site_name" content="KONJA POWER" />
+  <meta property="og:title" content="KONJA 125kW / 261kWh Шафа промислової системи зберігання енергії з рідинним охолодженням | Характеристики для EPC та інсталяторів" />
+  <meta property="og:description" content="Універсальна система зберігання енергії на 125кВт / 261кВт·год з рідинним охолодженням, розроблена для європейських EPC-компаній, інсталяторів сонячних систем та комерційних об'єктів." />
+  <meta property="og:url" content="https://konjabess.com/125kW-261kWh-cabinet/uk/" />
+  <meta property="og:image" content="../assets/cabinet-01.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KONJA 125kW / 261kWh Шафа промислової системи зберігання енергії з рідинним охолодженням" />
+  <meta name="twitter:description" content="Номінальна ємність 261,248 кВт·год, перетворювач PCS 125 кВт, LFP 314Ah, IP55, відповідність стандартам EN 50549-1 / VDE 4105 / CEI-016/021." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            konjaCyan: '#2CD8D5',
+            konjaLavender: '#C5C1FF',
+            konjaRose: '#FFBAC3',
+            footerDark: '#020617'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="../css/custom.css" />
+    <!-- KONJA_SEO_OG_SCHEMA_START -->
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Konja Power" />
+  <meta property="og:title" content="KONJA 125kW / 261kWh Шафа промислової системи зберігання енергії з рідинним охолодженням | Характеристики для EPC та інсталяторів" />
+  <meta property="og:description" content="Дізнайтеся про KONJA POWER KJ-BESS-125-261L: промислова шафа зберігання енергії на 125кВт / 261кВт·год з рідинним охолодженням, елементами LFP 314Ah, перетворювачем PCS 125кВт, аерозольним пожежогасінням, інтелектуальною системою керування енергією (EMS) та відповідністю європейським стандартам мережі (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta property="og:url" content="https://konjabess.com/125Kw-261kWh-cabinet/uk/" />
+  <meta property="og:image" content="https://konjabess.com/assets/cabinet-01.png" />
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KONJA 125kW / 261kWh Шафа промислової системи зберігання енергії з рідинним охолодженням | Характеристики для EPC та інсталяторів" />
+  <meta name="twitter:description" content="Дізнайтеся про KONJA POWER KJ-BESS-125-261L: промислова шафа зберігання енергії на 125кВт / 261кВт·год з рідинним охолодженням, елементами LFP 314Ah, перетворювачем PCS 125кВт, аерозольним пожежогасінням, інтелектуальною системою керування енергією (EMS) та відповідністю європейським стандартам мережі (EN 50549-1, VDE 4105, CEI-016/021)." />
+  <meta name="twitter:image" content="https://konjabess.com/assets/cabinet-01.png" />
+  <!-- Schema.org Organization + sameAs -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Konja Power",
+  "url": "https://konjabess.com",
+  "logo": "https://konjabess.com/assets/logo.png",
+  "sameAs": [
+    "https://www.konjapower.com",
+    "https://www.facebook.com/KONJABESS",
+    "https://www.instagram.com/konjapowerbess",
+    "https://www.linkedin.com/in/konjapower",
+    "https://www.youtube.com/@KONJAPOWER",
+    "https://x.com/konjapower",
+    "https://www.tiktok.com/@KONJAPOWER"
+  ]
+}
+  </script>
+  <!-- KONJA_SEO_OG_SCHEMA_END -->
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="glass-nav sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="https://konjabess.com" class="flex items-center gap-2.5 shrink-0" aria-label="Головна сторінка KONJA POWER">
+        <img src="../assets/logo.png" alt="Логотип KONJA POWER" class="h-8 w-auto object-contain" />
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#product" class="hover:text-slate-900 transition-colors">Огляд</a>
+        <a href="#cooling" class="hover:text-slate-900 transition-colors">Рідинне охолодження</a>
+        <a href="#fire" class="hover:text-slate-900 transition-colors">Пожежна безпека</a>
+        <a href="#pcs" class="hover:text-slate-900 transition-colors">Високовольтний блок та PCS</a>
+        <a href="#ems" class="hover:text-slate-900 transition-colors">EMS та хмара</a>
+        <a href="#specs" class="hover:text-slate-900 transition-colors">Характеристики</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="relative">
+          <button id="langSwitcherBtn" type="button" aria-expanded="false" aria-haspopup="true"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-white/85 hover:bg-white text-sm font-medium text-slate-700 shadow-sm transition">
+            <span id="currentLangFlag" class="text-base leading-none">🇺🇦</span>
+            <span id="currentLangCode" class="text-xs font-semibold tracking-wide">UK</span>
+            <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div id="langDropdownMenu"
+               class="lang-dropdown-menu hidden absolute right-0 mt-2 w-56 p-1.5 rounded-xl bg-white border border-slate-200 shadow-xl z-50">
+          </div>
+        </div>
+
+        <a href="#inquiry" class="hidden sm:inline-flex items-center px-4 py-2 rounded-xl text-sm btn-brand-gradient">
+          Отримати ціну
+        </a>
+
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Перемкнути меню">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200/70 bg-white/95 backdrop-blur-md px-4 py-4 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#product" class="block py-2 hover:text-teal-600">Огляд</a>
+      <a href="#cooling" class="block py-2 hover:text-teal-600">Рідинне охолодження</a>
+      <a href="#fire" class="block py-2 hover:text-teal-600">Пожежна безпека</a>
+      <a href="#pcs" class="block py-2 hover:text-teal-600">Високовольтний блок та PCS</a>
+      <a href="#ems" class="block py-2 hover:text-teal-600">EMS та хмара</a>
+      <a href="#specs" class="block py-2 hover:text-teal-600">Технічні характеристики</a>
+      <a href="#inquiry" class="block mt-2 text-center py-2.5 rounded-xl btn-brand-gradient">Отримати ціну</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="relative overflow-hidden py-16 lg:py-24 bg-white bg-tech-grid">
+      <div class="ambient-blob blob-cyan w-96 h-96 -top-24 -left-24" data-parallax="-0.06"></div>
+      <div class="ambient-blob blob-lavender w-[30rem] h-[30rem] top-12 right-0" data-parallax="0.05"></div>
+      <div class="ambient-blob blob-rose w-80 h-80 bottom-0 left-1/3" data-parallax="-0.04"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-slate-200/80 shadow-sm text-xs font-semibold text-slate-700">
+            <span class="w-2 h-2 rounded-full bg-teal-500"></span>
+            Модель: KJ-BESS-125-261L &bull; Промислова система "все в одному" з рідинним охолодженням
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-slate-900">
+            125 кВт / 261 кВт·год <br />
+            <span class="text-brand-gradient">Промислова шафа BESS</span> з рідинним охолодженням
+          </h1>
+          <p class="text-lg text-slate-600 max-w-2xl leading-relaxed">
+            Спроектовано для європейських та світових EPC-компаній, інсталяторів СЕС та комерційних об'єктів. Інтегрує п'ять модулів LFP 166.4В 314А·год (номінальна енергія <strong>261.248 кВт·год</strong>), <strong>PCS 125 кВт</strong>, інтелектуальне рідинне охолодження, аерозольне пожежогасіння та хмарну систему EMS у компактному корпусі IP55 площею <strong>1.35 м&sup2;</strong>.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#inquiry" class="px-6 py-3.5 rounded-xl text-sm sm:text-base btn-brand-gradient">
+              Запит технічного опису та ціни
+            </a>
+            <a href="#specs" class="px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold bg-white/90 border border-slate-200 text-slate-800 hover:bg-white shadow-sm transition">
+              Переглянути технічні характеристики
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6">
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">261.2<span class="text-sm font-medium text-slate-500"> кВт·год</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Номінальна енергія (1P260S)</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">125<span class="text-sm font-medium text-slate-500"> кВт</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Макс. 137.5 кВт (у мережі)</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">&gt;8000</div>
+              <div class="text-xs text-slate-500 mt-0.5">Циклів при 70% EOL</div>
+            </div>
+            <div class="glass-card rounded-2xl p-4">
+              <div class="text-2xl font-bold text-slate-900">1.35<span class="text-sm font-medium text-slate-500"> м&sup2;</span></div>
+              <div class="text-xs text-slate-500 mt-0.5">Компактна площа IP55</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md parallax-item" data-parallax="0.03">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 flex items-center justify-center bg-gradient-to-br from-white/95 via-white/75 to-slate-50/80">
+              <img src="../assets/cabinet-01.png" alt="KONJA POWER 125kW 261kWh Шафа промислової системи зберігання енергії з рідинним охолодженням" class="w-full h-auto max-h-[460px] object-contain drop-shadow-2xl" />
+            </div>
+            <div class="mt-4 grid grid-cols-3 gap-3">
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-01.png" alt="Вигляд зліва" class="h-16 w-full object-contain" /></div>
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-02.png" alt="Вигляд спереду" class="h-16 w-full object-contain" /></div>
+              <div class="glass-card rounded-xl p-2 bg-white/85"><img src="../assets/cabinet-03.png" alt="Вигляд справа" class="h-16 w-full object-contain" /></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 1: PRODUCT INFORMATION (BALANCED 5:7 LAYOUT) ==================== -->
+    <section id="product" class="section-tinted py-20 lg:py-24 overflow-hidden">
+      <div class="ambient-blob blob-cyan w-72 h-72 -right-24 top-16 opacity-20"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">01 &bull; Архітектура системи</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Компонування шафи та основні модулі</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Акумуляторний кластер поєднує п'ять акумуляторних модулів LFP 166.4В 314А·год, один високовольтний блок та двонаправлений інвертор PCS потужністю 125 кВт в одному зручному для обслуговування корпусі з підтримкою паралельного розширення до 12 одиниць.
+          </p>
+        </div>
+
+        <!-- Balanced 5:7 split: constrained height on portrait image + rich structured cards on right -->
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-stretch reveal">
+          <!-- Left Image Column (5/12) with fixed clean aspect ratio & overlay caption -->
+          <div class="lg:col-span-5 flex flex-col">
+            <div class="glass-card-static rounded-3xl p-4 h-full flex flex-col justify-between bg-white/95">
+              <div class="relative rounded-2xl overflow-hidden bg-slate-100 flex-1 flex items-center justify-center min-h-[380px] lg:min-h-0">
+                <img src="../assets/ppt-01.jpg" alt="Внутрішнє компонування шафи KONJA 125kW/261kWh BESS"
+                     class="w-full h-full max-h-[540px] object-cover object-center" />
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent p-5">
+                  <div class="flex flex-wrap items-center justify-between gap-2 text-white">
+                    <div>
+                      <div class="text-xs uppercase tracking-wider text-teal-300 font-semibold">Вигляд зсередини</div>
+                      <div class="text-sm font-bold">KJ-BESS-125-261L Все в одному</div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white/15 backdrop-blur border border-white/25">
+                      1000 &times; 2250 &times; 1350 мм
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <!-- Subtle bottom metric bar matching right column height -->
+              <div class="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-slate-100 text-center">
+                <div>
+                  <div class="text-sm font-bold text-slate-900">1P260S</div>
+                  <div class="text-[11px] text-slate-500">Топологія</div>
+                </div>
+                <div class="border-x border-slate-100">
+                  <div class="text-sm font-bold text-slate-900">2 500 кг</div>
+                  <div class="text-[11px] text-slate-500">Вага пристрою</div>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-teal-600">До 12&times;</div>
+                  <div class="text-[11px] text-slate-500">Паралельні блоки</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Structured Architecture Cards (7/12) -->
+          <div class="lg:col-span-7 flex flex-col justify-between gap-4">
+            <div class="grid sm:grid-cols-2 gap-4 flex-1">
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-teal-50 text-teal-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">5 &times; Акумуляторні модулі LFP</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    П'ять встановлених один на один модулів LiFePO4 166.4В / 314А·год (по 52.2 кВт·год кожен), що забезпечують загальну енергію кластера <strong>261.248 кВт·год</strong> з високою термічною стабільністю та тривалим терміном служби.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-teal-700">
+                  Комірки 3.2В / 314А·год &bull; 90% DoD
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-indigo-50 text-indigo-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Елементи керування на передній панелі</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Добре видимі індикатори <strong>POWER</strong> (Живлення), <strong>RUN</strong> (Робота) та <strong>ALM</strong> (Тривога) у поєднанні з легкодоступною кнопкою аварійної зупинки для швидкого реагування на безпеку на об'єкті.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-indigo-700">
+                  Доступ для обслуговування з одного боку
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-purple-50 text-purple-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Заводська інтеграція</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Поєднує високовольтний блок, інвертор PCS 125 кВт, трубопроводи рідинного охолодження, осушувач повітря, систему аерозольного пожежогасіння, контролер EMS та лічильник електроенергії Acrel в одній шафі Plug-and-Play.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-purple-700">
+                  Зменшення обсягу монтажних робіт для EPC
+                </div>
+              </div>
+
+              <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-3 mb-2.5">
+                    <span class="icon-chip bg-rose-50 text-rose-600">
+                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+                    </span>
+                    <h3 class="font-bold text-slate-900">Зовнішня стійкість</h3>
+                  </div>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    Всепогодний корпус класу захисту <strong>IP55</strong> з антикорозійним покриттям C3 (опціонально C4), розроблений для надійної роботи на відкритому повітрі при температурі від <strong>&minus;20&deg;C до +50&deg;C</strong>.
+                  </p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-slate-200/60 text-xs font-medium text-rose-700">
+                  IP55 &bull; C3 / C4 опціонально &bull; Висота до 3000 м
+                </div>
+              </div>
+            </div>
+
+            <!-- Horizontal Component Checklist Bar to fill height harmoniously -->
+            <div class="glass-card rounded-2xl p-5 bg-white/90">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Чек-лист вбудованих підсистем</div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-y-2 gap-x-4 text-xs font-medium text-slate-700">
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Блок рідинного охолодження</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Детектори тепла та диму</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>Аерозольне пожежогасіння</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Локальний екран SCADA</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Модуль осушувача</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Датчик занурення у воду</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Високовольтний блок (BCU)</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Інвертор PCS 125кВт</div>
+                <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>Лічильник Acrel ADL400</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: LIQUID COOLING & DEHUMIDIFICATION ==================== -->
+    <section id="cooling" class="section-gradient-soft py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-indigo-600">02 &bull; Термоменеджмент</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Інтелектуальне рідинне охолодження та контроль вологості</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Понад на 40% вища ефективність тепловідведення порівняно з системами повітряного охолодження, що обмежує різницю температур елементів до рівня <strong>&le;3&deg;C</strong> для максимізації терміну служби та надійності акумуляторів.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-02.jpg" alt="Блок рідинного охолодження" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Блок рідинного охолодження</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Керування в реальному часі із замкненим контуром</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">
+                Постійно контролює температуру комірок. При перевищенні порогових значень циркуляційні насоси подають охолоджувальну рідину через охолоджувальні пластини та динамічно регулюють швидкість вентилятора/насоса для економії енергії.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-03.jpg" alt="Параметри порогових значень охолодження" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; Налаштування параметрів</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Повністю автоматичні пороги</h3>
+              <ul class="text-sm text-slate-600 mt-2 space-y-2 flex-1">
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Активація охолодження</span><strong class="text-slate-900">29&deg;C</strong></li>
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Активація обігріву</span><strong class="text-slate-900">12&deg;C</strong></li>
+                <li class="flex justify-between"><span>Режим роботи</span><strong class="text-teal-700">Повністю автоматичний</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-slate-100">
+              <img src="../assets/ppt-04.jpg" alt="Напівпровідниковий осушувач повітря" class="w-full h-full object-cover" />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-xs font-semibold text-pink-600 uppercase">03 &bull; Осушувач повітря</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Контроль конденсації на вимогу</h3>
+              <ul class="text-sm text-slate-600 mt-2 space-y-2 flex-1">
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Увімкнення по вологості</span><strong class="text-slate-900">70% відн. вологості</strong></li>
+                <li class="flex justify-between border-b border-slate-100 pb-1"><span>Вимкнення по вологості</span><strong class="text-slate-900">50% відн. вологості</strong></li>
+                <li class="flex justify-between"><span>Поріг нагріву</span><strong class="text-slate-900">5&deg;C</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 glass-card rounded-2xl p-6 grid md:grid-cols-12 gap-6 items-center reveal">
+          <div class="md:col-span-4 flex gap-3">
+            <img src="../assets/ppt-05.jpg" alt="Охолоджувальна рідина SoluKing SK-E50-B" class="w-1/2 h-32 object-cover rounded-xl border border-slate-200 shadow-sm" />
+            <img src="../assets/ppt-06.jpg" alt="Чиста деіонізована охолоджувальна рідина" class="w-1/2 h-32 object-cover rounded-xl border border-slate-200 shadow-sm" />
+          </div>
+          <div class="md:col-span-8">
+            <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full mb-2">Температура замерзання &minus;40&deg;C</span>
+            <h4 class="font-bold text-lg text-slate-900">Спеціалізована охолоджувальна рідина для BESS (SoluKing SK-E50-B)</h4>
+            <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+              Виготовлена з <strong>деіонізованої води</strong>, <strong>інгібіторів pH, корозії та накипу</strong>, а також <strong>гліколевих антифризних добавок</strong> для забезпечення довгострокової хімічної стабільності в екстремальних кліматичних умовах. Чиста рідина без масел запобігає утворенню осаду, який може засмітити прецизійні канали рідинного охолодження.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: FIRE PROTECTION ==================== -->
+    <section id="fire" class="py-20 lg:py-24 bg-white relative bg-tech-grid">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-rose-600">03 &bull; Багатошарова безпека</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Активна система пожежної безпеки</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Дубльовані датчики тепла та диму в поєднанні з автоматичним аерозольним пожежогасінням охоплюють весь акумуляторний кластер для швидкого реагування без залишків.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-07.jpg" alt="Детектор тепла" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">01 &bull; Детектор тепла</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Безперервний термічний контроль</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Вбудовані датчики термопари/термістора контролюють температуру навколишнього середовища та миттєво активують сигналізацію або пожежогасіння при перевищенні порогу.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-08.jpg" alt="Детектор диму" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">02 &bull; Детектор диму</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Оптичне виявлення частинок</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Виявляє частинки диму на ранній стадії та передає миттєві сигнали тривоги до EMS та аварійних блокувань.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-09.jpg" alt="Генератор аерозолю для пожежогасіння" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <span class="text-xs font-semibold text-rose-600 uppercase">03 &bull; Аерозольне гасіння</span>
+              <h3 class="text-lg font-bold text-slate-900 mt-1">Покриття аерозолем усього кластера</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">При підтвердженому сигналі пожежі сертифікований за стандартом CE генератор аерозолю (щільність 100 г/м&sup3;, термін служби 10 років) автоматично покриває акумуляторний кластер.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: HV BOX & PCS ==================== -->
+    <section id="pcs" class="section-tinted py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">04 &bull; Силова електроніка</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Високовольтний блок та інвертор PCS 125 кВт</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Безшовне керування PQ у мережі та мілсекундне перемикання VF поза мережею з вбудованим попереднім зарядом, моніторингом ізоляції та багатоступеневою ізоляцією несправностей.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-slate-100"><img src="../assets/ppt-10.jpg" alt="Високовольтний блок з BCU" class="w-full h-full object-cover" /></div>
+            <div class="p-6 sm:p-8 flex-1">
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Високовольтний блок (BCU)</span>
+              <h3 class="text-xl font-bold text-slate-900 mt-1">Безпечна подача живлення та ізоляція</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Інтегрує блок керування акумулятором (BCU) з обмеженням струму попереднього заряду для запобігання високовольтним стрибкам під час запуску. Координує роботу з BMS в режимі реального часу для моніторингу напруги, температури та струму комірок, миттєво відключаючись за допомогою запобіжників та реле у разі перевантаження струмом, короткого замикання або аномалій ізоляції.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[16/10] overflow-hidden bg-slate-100"><img src="../assets/ppt-11.jpg" alt="Інвертор PCS 125кВт" class="w-full h-full object-cover" /></div>
+            <div class="p-6 sm:p-8 flex-1">
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; Двонаправлений PCS 125 кВт</span>
+              <h3 class="text-xl font-bold text-slate-900 mt-1">Перетворення AC/DC та підтримка мережі</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Підтримує регулювання активної/реактивної потужності (PQ-контроль) у мережевому режимі для зрізання піків та арбітражу. Перемикається на автономний режим VF протягом мілісекунд під час збоїв у мережі, підтримуючи 100% несиметричне навантаження та &lt;3% THDi при повному навантаженні.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: EMS & CLOUD PLATFORM ==================== -->
+    <section id="ems" class="section-gradient-soft py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-indigo-600">05 &bull; Цифровий інтелект</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">EMS, локальна SCADA та хмарна платформа</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Оптимізоване за допомогою штучного інтелекту планування максимізує рентабельність інвестицій завдяки тарифам пікового/непікового навантаження, самоспоживанню сонячної енергії та керуванню попитом — локально та віддалено.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-12.jpg" alt="Промисловий контролер EMS" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">Модуль контролера EMS</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Збирає дані BMS, PCS та датчиків у реальному часі. Динамічно виконує стратегії заряду/розряду та інтегрується з пожежною безпекою та мережевими блокуваннями.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-14.jpg" alt="Локальний сенсорний екран SCADA" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">Локальний сенсорний екран SCADA</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Промисловий дисплей на дверях для візуалізації потоків енергії в реальному часі, моніторингу напруги/температури комірок, ручного керування та пусконалагоджувальних робіт на об'єкті.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden"><img src="../assets/ppt-13.jpg" alt="Панель хмарної платформи iEMS" class="w-full h-full object-cover" /></div>
+            <div class="p-6 flex-1">
+              <h3 class="text-lg font-bold text-slate-900">Хмарна платформа iEMS</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">Централізований моніторинг парку обладнання, звіти про прибутки, віддалена діагностика та автоматичні сповіщення про обслуговування через Modbus TCP/RTU, MQTT та HTTP.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: POWER DISTRIBUTION & FULL SPECS ==================== -->
+    <section id="specs" class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="text-xs font-bold tracking-widest uppercase text-teal-600">06 &bull; Розподіл та специфікація</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Розподіл живлення та технічні характеристики</h2>
+          <div class="section-accent-bar"></div>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Точний двонаправлений облік і захист від проникнення води у поєднанні з повною відповідністю європейським мережевим кодексам.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 mb-12 reveal">
+          <div class="glass-card rounded-2xl p-6 flex flex-col sm:flex-row gap-5 items-center">
+            <img src="../assets/ppt-16.jpg" alt="Датчик занурення у воду" class="w-full sm:w-36 h-36 object-cover rounded-xl shrink-0 border border-slate-100" />
+            <div>
+              <span class="text-xs font-semibold text-teal-600 uppercase">01 &bull; Датчик занурення у воду</span>
+              <h3 class="font-bold text-slate-900 text-lg mt-1">Захист від затоплення та витоків</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Активує звукові/візуальні сигнали тривоги, хмарні сповіщення та автоматичне відключення живлення при контакті з водою для запобігання небезпечним ситуаціям.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-6 flex flex-col sm:flex-row gap-5 items-center">
+            <img src="../assets/ppt-15.jpg" alt="Лічильник електроенергії Acrel ADL400" class="w-full sm:w-36 h-36 object-cover rounded-xl shrink-0 border border-slate-100" />
+            <div>
+              <span class="text-xs font-semibold text-indigo-600 uppercase">02 &bull; Лічильник електроенергії (ADL400)</span>
+              <h3 class="font-bold text-slate-900 text-lg mt-1">Облік енергії комерційного класу</h3>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">Записує енергію заряду/розряду, спожиту з мережі та віддану назад у мережу, для точного розрахунку тарифів та аналізу ефективності.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card-static rounded-3xl overflow-hidden reveal">
+          <div class="px-6 py-4 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-base">KJ-BESS-125-261L &mdash; Технічні параметри</h3>
+            <span class="text-xs px-2.5 py-1 rounded-full bg-teal-500/20 text-teal-300 border border-teal-400/30">Відповідність мережевим кодексам ЄС</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left spec-table">
+              <tbody class="divide-y divide-slate-200/70">
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Параметри акумулятора</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700 w-1/2">Номінальна енергія</td><td class="px-6 py-3 text-slate-900 font-semibold">261 кВт·год (номінал 261.248 кВт·год)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Специфікація комірки</td><td class="px-6 py-3 text-slate-900">3.2В / 314А·год, LFP</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Конфігурація системи</td><td class="px-6 py-3 text-slate-900">1P260S (5 модулів &times; 166.4В 314А·год)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Номінальна напруга / Діапазон</td><td class="px-6 py-3 text-slate-900">832В / 728&ndash;949В</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Номінальна швидкість заряду (C-Rate) / DoD</td><td class="px-6 py-3 text-slate-900">0.5C / 90% DoD</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Ресурс циклів</td><td class="px-6 py-3 text-slate-900">&gt;8,000 циклів при 70% EOL</td></tr>
+
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Параметри змінного струму (у мережі / поза мережею)</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Номінальна / Максимальна потужність (у мережі)</td><td class="px-6 py-3 text-slate-900 font-semibold">125 кВт / 137.5 кВт</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Номінальна напруга змінного струму / Частота</td><td class="px-6 py-3 text-slate-900">380/400В, 50/60 Гц (3P4W)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Номінальний струм / Коефіцієнт потужності</td><td class="px-6 py-3 text-slate-900">180А / від &minus;1 до +1</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">THDi (повне навантаження) / THDv (автономний режим)</td><td class="px-6 py-3 text-slate-900">&le;3% / &le;3% (лінійне навантаження)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Можливість несиметричного навантаження</td><td class="px-6 py-3 text-slate-900">100%</td></tr>
+
+                <tr class="bg-slate-100/80"><th colspan="2" class="px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-slate-700">Система та відповідність стандартам</th></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Ефективність системи</td><td class="px-6 py-3 text-slate-900">&gt;87% (при 0.5P, 25&deg;C)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Метод охолодження</td><td class="px-6 py-3 text-slate-900">Акумулятор: Рідинне охолодження | PCS: Повітряне охолодження</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Клас захисту / Корозійний клас</td><td class="px-6 py-3 text-slate-900">IP55 / C3 (опціонально C4)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Робоча температура / Вологість / Висота</td><td class="px-6 py-3 text-slate-900">&minus;20&deg;C~+50&deg;C / 0~95% відн. вологості / 3,000м (зниження номінальних характеристик &gt;2,000м)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Протоколи зв'язку</td><td class="px-6 py-3 text-slate-900">Modbus TCP, Modbus RTU, MQTT, HTTP</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Розміри (Ш&times;В&times;Г) / Вага</td><td class="px-6 py-3 text-slate-900">1000 &times; 2250 &times; 1350 мм / 2 500 кг</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Гарантійний термін</td><td class="px-6 py-3 text-slate-900">5 років стандартна</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Відповідність мережевим кодексам</td><td class="px-6 py-3 text-slate-900">EN 50549-1, EN 61000-6-2, EN 62477-1, NRS 097-2-1, VDE 4105:2018, VDE 0124-100:2020, G99 (PL, NL, BE, GR, SE тощо)</td></tr>
+                <tr><td class="px-6 py-3 font-medium text-slate-700">Системні сертифікати</td><td class="px-6 py-3 text-slate-900">IEC 62619, IEC 62477, IEC 61000, UN 38.3, CEI-016/021</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INQUIRY & CONTACT (#inquiry) ==================== -->
+    <section id="inquiry" class="section-gradient-soft py-20 lg:py-24 border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start reveal">
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs font-bold tracking-widest uppercase text-teal-600">B2B Запит та ціна</span>
+              <h2 class="text-3xl sm:text-4xl font-bold mt-2 text-slate-900">Зв'яжіться з нашою інженерною командою</h2>
+              <p class="text-slate-600 mt-3 leading-relaxed">
+                Запитуйте ціни для конкретного проекту, однолінійні схеми, європейські сертифікати мережі або розрахунок паралельної системи для вашої майбутньої промислової інсталяції.
+              </p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-6 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">Пряма електронна пошта</div>
+                  <a href="mailto:Tim@konjapower.com" class="font-semibold text-slate-900 hover:text-teal-600">Tim@konjapower.com</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654z"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">WhatsApp</div>
+                  <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-emerald-600">+86 180 3344 5030</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-500 font-medium">Офіційний веб-сайт</div>
+                  <a href="https://www.konjapower.com" target="_blank" rel="noopener noreferrer" class="font-semibold text-slate-900 hover:text-indigo-600">https://www.konjapower.com</a>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-500 leading-relaxed">
+              <strong>Зобов'язання щодо відповіді:</strong> Усі B2B-запити отримують персональну відповідь інженерної та комерційної служби протягом <strong>24 робочих годин</strong> (підтримка в години перетину CET/CST).
+            </p>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="b2bInquiryForm" action="https://formspree.io/f/xzegkvpe" method="POST"
+                  class="glass-card-static rounded-3xl p-6 sm:p-8 space-y-5 bg-white/95">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" />
+              <input type="hidden" name="_subject" value="Новий B2B запит - KONJA 125kW/261kWh BESS" />
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="company" class="block text-sm font-medium text-slate-700 mb-1.5">Назва компанії *</label>
+                  <input id="company" name="company" type="text" required placeholder="напр. SolarTech GmbH"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+                <div>
+                  <label for="country" class="block text-sm font-medium text-slate-700 mb-1.5">Країна / Регіон *</label>
+                  <input id="country" name="country" type="text" required placeholder="напр. Німеччина, Італія, Польща"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="requirement" class="block text-sm font-medium text-slate-700 mb-1.5">Вимоги до проекту (кВт / кВт·год) *</label>
+                  <select id="requirement" name="requirement" required
+                          class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm">
+                    <option value="">Виберіть ємність...</option>
+                    <option value="1x 125kW / 261kWh">1&times; Шафа (125 кВт / 261 кВт·год)</option>
+                    <option value="2-4x 250-500kW / 522-1044kWh">2&ndash;4&times; Шафи (522&ndash;1,044 кВт·год)</option>
+                    <option value="5-12x Parallel (up to 3.13MWh)">5&ndash;12&times; Паралельно (до 3.13 МВт·год)</option>
+                    <option value="Custom Utility / MWh Project">Власний промисловий / МВт·год проект</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-medium text-slate-700 mb-1.5">Робоча електронна пошта *</label>
+                  <input id="email" name="email" type="email" required placeholder="name@company.com"
+                         class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="phone" class="block text-sm font-medium text-slate-700 mb-1.5">WhatsApp / Телефон *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="+49 ..."
+                       class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm" />
+              </div>
+
+              <div>
+                <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Додаткові примітки (необов'язково)</label>
+                <textarea id="message" name="message" rows="3" placeholder="Цільовий термін постачання, вимоги до мережевих кодексів або сценарій встановлення..."
+                          class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-teal-400 text-sm"></textarea>
+              </div>
+
+              <button id="submitBtn" type="submit" class="w-full py-3.5 rounded-xl text-sm sm:text-base btn-brand-gradient cursor-pointer">
+                Надіслати B2B запит
+              </button>
+
+              <div id="formStatus" class="hidden" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER (#020617) ==================== -->
+  <footer class="site-footer py-14 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+        <div class="md:col-span-6 space-y-3">
+          <a href="https://konjabess.com" class="inline-flex items-center" aria-label="Головна сторінка KONJA POWER"><img src="../assets/logo.png" alt="Логотип KONJA POWER" class="h-8 w-auto object-contain brightness-0 invert" /></a>
+          <p class="text-sm text-slate-400">Shenzhen Konja Green Power Technology Co., Ltd.</p>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            1st Fl, Bldg A2, Bay Area Future Science &amp; Tech Park, Longgang Dist, Shenzhen, 518116, China
+          </p>
+        </div>
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <div class="text-white font-semibold mb-2">Навігація</div>
+          <a href="#product" class="block text-slate-400 hover:text-white transition">Огляд продукту</a>
+          <a href="#cooling" class="block text-slate-400 hover:text-white transition">Рідинне охолодження</a>
+          <a href="#fire" class="block text-slate-400 hover:text-white transition">Пожежна безпека</a>
+          <a href="#pcs" class="block text-slate-400 hover:text-white transition">Високовольтний блок та PCS</a>
+          <a href="#ems" class="block text-slate-400 hover:text-white transition">EMS та хмара</a>
+          <a href="#specs" class="block text-slate-400 hover:text-white transition">Технічні характеристики</a>
+        </div>
+        <div class="md:col-span-3 space-y-2 text-sm">
+          <div class="text-white font-semibold mb-2">Контакти</div>
+          <a href="mailto:Tim@konjapower.com" class="block text-slate-400 hover:text-white transition">Tim@konjapower.com</a>
+          <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" class="block text-slate-400 hover:text-white transition">+86 180 3344 5030</a>
+          <a href="https://www.konjapower.com" target="_blank" rel="noopener noreferrer" class="block text-slate-400 hover:text-white transition">www.konjapower.com</a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        
+        <div id="shared-links-container"></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- KONJA_SHARED_LINKS_BLOCK_START -->
+  <section id="konja-shared-links-section" class="border-t border-slate-800 bg-slate-950 text-slate-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-wrap items-center gap-2">
+      <span id="konja-shared-links-title" class="text-xs font-semibold text-slate-500 mr-1">Related Landing Pages</span>
+      <div id="konja-shared-links-list" class="flex flex-wrap gap-2"></div>
+    </div>
+  </section>
+  <script src="https://konjabess.com/shared/links.js"></script>
+  <script>
+    (function () {
+      var htmlEl = document.documentElement;
+      var lang = (htmlEl.getAttribute("data-lang") || htmlEl.getAttribute("lang") || "en").split("-")[0].toLowerCase();
+      var registry = window.KONJA_SHARED_LINKS;
+      if (!registry) return;
+      var pack = registry[lang] || registry.en;
+      if (!pack) return;
+      var titleEl = document.getElementById("konja-shared-links-title");
+      var listEl = document.getElementById("konja-shared-links-list");
+      if (titleEl && pack.title) titleEl.textContent = pack.title;
+      if (listEl && Array.isArray(pack.items)) {
+        listEl.innerHTML = pack.items
+          .map(function (item) {
+            return '<a href="' + item.href + '" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-600 text-xs text-slate-300 hover:text-white transition-colors">' + item.label + '</a>';
+          })
+          .join("");
+      }
+    })();
+  </script>
+  <!-- KONJA_SHARED_LINKS_BLOCK_END -->
+
+  <!-- ==================== FLOATING ACTION BUTTONS ==================== -->
+  <div class="floating-actions fixed bottom-6 right-6 z-40 flex flex-col gap-3">
+    <a href="https://wa.me/8618033445030" target="_blank" rel="noopener noreferrer" aria-label="Чат у WhatsApp"
+       class="whatsapp-float w-12 h-12 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-lg flex items-center justify-center transition transform hover:scale-110">
+      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+    </a>
+    <a href="#inquiry" aria-label="Перейти до форми запиту"
+       class="w-12 h-12 rounded-full btn-brand-gradient shadow-lg flex items-center justify-center transition transform hover:scale-110">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/languages.js"></script>
+  <script src="../js/i18n/uk.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
