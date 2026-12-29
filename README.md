@@ -1,0 +1,1 @@
+# 125kW-261kWh-Struction-Layout-Introduction
