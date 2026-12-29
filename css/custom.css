@@ -249,3 +249,30 @@ body {
 [dir="rtl"] .lang-dropdown-menu a {
   flex-direction: row-reverse;
 }
+
+/* 收紧页脚底部与社媒图标栏高度，并置于最底部 */
+.site-footer {
+  padding-bottom: 16px !important;
+}
+
+#shared-links-container {
+  width: 100%;
+  margin-top: 8px !important;
+  padding-top: 8px !important;
+  padding-bottom: 0 !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 压低 links.js 动态插入的区块/列表高度 */
+#shared-links-container > *,
+.site-footer .social-links,
+.site-footer .social-icons {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+  min-height: auto !important;
+}
