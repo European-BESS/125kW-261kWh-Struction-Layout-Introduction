@@ -1,0 +1,251 @@
+/* KONJA POWER - 125kW / 261kWh C&I BESS Cabinet Landing Page Styles (v2 Refined) */
+:root {
+  --grad-start: #2CD8D5;
+  --grad-mid: #C5C1FF;
+  --grad-end: #FFBAC3;
+  --brand-gradient: linear-gradient(135deg, #2CD8D5 0%, #C5C1FF 52%, #FFBAC3 100%);
+  --brand-gradient-soft: linear-gradient(135deg, rgba(44, 216, 213, 0.14) 0%, rgba(197, 193, 255, 0.14) 50%, rgba(255, 186, 195, 0.14) 100%);
+  --surface-glass: rgba(255, 255, 255, 0.78);
+  --surface-glass-strong: rgba(255, 255, 255, 0.92);
+  --border-glass: rgba(255, 255, 255, 0.7);
+  --footer-bg: #020617;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: var(--text-main);
+  background-color: #f8fafc;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Diffused ambient gradient blobs */
+.ambient-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(85px);
+  opacity: 0.36;
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform;
+}
+
+.blob-cyan { background: #2CD8D5; }
+.blob-lavender { background: #C5C1FF; }
+.blob-rose { background: #FFBAC3; }
+
+/* Subtle engineering dot-grid overlay for B2B precision feel */
+.bg-tech-grid {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Gradient text & accents */
+.text-brand-gradient {
+  background: linear-gradient(120deg, #0d9488 0%, #6366f1 55%, #ec4899 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-brand-gradient {
+  background: var(--brand-gradient);
+  color: #0f172a;
+  font-weight: 600;
+  box-shadow: 0 10px 25px -8px rgba(44, 216, 213, 0.45), 0 4px 12px -4px rgba(197, 193, 255, 0.4);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.btn-brand-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -8px rgba(44, 216, 213, 0.55), 0 6px 16px -4px rgba(255, 186, 195, 0.5);
+  filter: brightness(1.03);
+}
+
+/* Glassmorphism cards */
+.glass-card {
+  background: var(--surface-glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 44px -14px rgba(15, 23, 42, 0.13), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  border-color: rgba(44, 216, 213, 0.5);
+}
+
+.glass-card-static {
+  background: var(--surface-glass-strong);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  box-shadow: 0 14px 36px -14px rgba(15, 23, 42, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+/* Section alternating distinction */
+.section-tinted {
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  position: relative;
+}
+
+.section-gradient-soft {
+  background: var(--brand-gradient-soft), #ffffff;
+  position: relative;
+}
+
+/* Language switcher custom scrollbar */
+.lang-dropdown-menu {
+  max-height: 320px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 rgba(241, 245, 249, 0.8);
+}
+
+.lang-dropdown-menu::-webkit-scrollbar {
+  width: 6px;
+}
+
+.lang-dropdown-menu::-webkit-scrollbar-track {
+  background: rgba(241, 245, 249, 0.8);
+  border-radius: 9999px;
+}
+
+.lang-dropdown-menu::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2CD8D5, #C5C1FF);
+  border-radius: 9999px;
+}
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Parallax helper */
+.parallax-item {
+  will-change: transform;
+  transition: transform 0.1s linear;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #020617;
+  color: #cbd5e1;
+}
+
+/* Image frame polish */
+.img-frame {
+  overflow: hidden;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.12);
+  background: #ffffff;
+}
+
+.img-frame img {
+  transition: transform 0.55s ease;
+}
+
+.img-frame:hover img {
+  transform: scale(1.03);
+}
+
+/* Icon chip inside cards */
+.icon-chip {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Gradient pill divider under section headings */
+.section-accent-bar {
+  width: 3.5rem;
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--brand-gradient);
+  margin: 0.85rem auto 0;
+}
+
+/* RTL adjustments */
+[dir="rtl"] body {
+  text-align: right;
+}
+
+[dir="rtl"] .lang-dropdown-menu {
+  left: 0;
+  right: auto;
+}
+
+[dir="rtl"] .floating-actions {
+  left: 1.5rem;
+  right: auto;
+}
+
+/* Subtle spec table stripes */
+.spec-table tbody tr:nth-child(even) {
+  background-color: rgba(241, 245, 249, 0.55);
+}
+
+.spec-table tbody tr:hover {
+  background-color: rgba(44, 216, 213, 0.08);
+}
+
+/* Floating CTA pulse */
+@keyframes softPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.45); }
+  50% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+}
+
+.whatsapp-float {
+  animation: softPulse 2.8s infinite;
+}
+
+/* Enhanced RTL & Form Layout Support */
+[dir="rtl"] .spec-table th,
+[dir="rtl"] .spec-table td {
+  text-align: right;
+}
+
+[dir="rtl"] #b2bInquiryForm label,
+[dir="rtl"] #b2bInquiryForm input,
+[dir="rtl"] #b2bInquiryForm select,
+[dir="rtl"] #b2bInquiryForm textarea {
+  text-align: right;
+}
+
+[dir="rtl"] #b2bInquiryForm input[type="email"],
+[dir="rtl"] #b2bInquiryForm input[type="tel"] {
+  direction: ltr;
+  text-align: right;
+}
+
+[dir="rtl"] .lang-dropdown-menu a {
+  flex-direction: row-reverse;
+}
