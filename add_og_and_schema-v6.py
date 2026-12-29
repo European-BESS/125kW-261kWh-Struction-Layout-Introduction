@@ -10,14 +10,14 @@ Konja Power — 一键批量配置 Open Graph (OG) 标签与 Schema.org (Organiz
 
 用法示例:
     # 1. 自动根据当前目录（仓库文件夹名）匹配 REPO_OG_IMAGES 与 REPO_SITE_URLS
-    python add_og_and_schema-v5.py --dry-run
-    python add_og_and_schema-v5.py
+    python add_og_and_schema-v6.py --dry-run
+    python add_og_and_schema-v6.py
 
     # 2. 手动指定目标目录、仓库名和专属分享图（覆盖根目录及所有子目录）
-    python add_og_and_schema-v5.py --dir ./125Kw-261kWh-cabinet --image https://konjabess.com/125Kw-261kWh-cabinet/assets/cabinet-right.png
+    python add_og_and_schema-v6.py --dir ./125Kw-261kWh-cabinet --image https://konjabess.com/125kW-261kWh-Struction-Layout-Introduction/assets/konjabess.png
 
     # 3. 仅指定仓库键名，使用脚本内 REPO_OG_IMAGES 配置
-    python add_og_and_schema-v5.py --dir ./docs --repo 125Kw-261kWh-cabinet
+    python add_og_and_schema-v6.py --dir ./docs --repo 125Kw-261kWh-cabinet
 """
 
 import argparse
