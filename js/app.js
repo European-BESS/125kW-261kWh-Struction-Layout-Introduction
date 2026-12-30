@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
   initParallax();
   initScrollReveal();
+  initHeroGallery();
   initInquiryForm();
 });
 
@@ -192,4 +193,53 @@ function initInquiryForm() {
       submitBtn.innerHTML = originalText;
     }
   });
+}
+
+/* -------------------------------------------
+   6. Hero Product Image Thumbnail Switcher
+------------------------------------------- */
+function initHeroGallery() {
+  const mainImg = document.getElementById("heroMainImage");
+  const thumbs = document.querySelectorAll(".hero-thumb");
+  if (!mainImg || !thumbs.length) return;
+
+  // Preload thumbnail images for instant switching
+  thumbs.forEach((btn) => {
+    const src = btn.getAttribute("data-src") || btn.querySelector("img")?.getAttribute("src");
+    if (src) {
+      const preload = new Image();
+      preload.src = src;
+    }
+  });
+
+  thumbs.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const imgEl = btn.querySelector("img");
+      const newSrc = btn.getAttribute("data-src") || imgEl?.getAttribute("src");
+      const newAlt = btn.getAttribute("data-alt") || imgEl?.getAttribute("alt") || mainImg.alt;
+
+      if (!newSrc || mainImg.getAttribute("src") === newSrc) {
+        updateActiveThumb(thumbs, btn);
+        return;
+      }
+
+      // Smooth fade transition
+      mainImg.style.opacity = "0.25";
+      window.setTimeout(() => {
+        mainImg.setAttribute("src", newSrc);
+        mainImg.setAttribute("alt", newAlt);
+        mainImg.style.opacity = "1";
+      }, 120);
+
+      updateActiveThumb(thumbs, btn);
+    });
+  });
+
+  function updateActiveThumb(allThumbs, activeBtn) {
+    allThumbs.forEach((t) => {
+      const isActive = t === activeBtn;
+      t.classList.toggle("is-active", isActive);
+      t.setAttribute("aria-pressed", String(isActive));
+    });
+  }
 }
